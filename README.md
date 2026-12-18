@@ -25,6 +25,7 @@ Batched editorial ranking with soft sector diversity, powered by GitHub Actions,
 | :---: |
 | <img src=".github/assets/screenshot-phone.png" alt="The Tech Newsroom phone screenshot" width="300" /> |
 
+
 </div>
 
 TheTechNewsroom discovers, filters, ranks, verifies, and publishes the most important technology stories to the Telegram channel **@TheTechNewsroom**. All eligible stories compete in one ranked pool, and the bot publishes the strongest available stories rather than forcing weak category quotas.
@@ -56,28 +57,27 @@ Every run scores all eligible candidates and publishes only the ones that clear 
 
 The primary source universe contains 20 tech publications:
 
-| Source | Domain |
-|---|---|
-| TechCrunch | `techcrunch.com` |
-| The Verge | `theverge.com` |
-| WIRED | `wired.com` |
-| Ars Technica | `arstechnica.com` |
-| Engadget | `engadget.com` |
-| MIT Technology Review | `technologyreview.com` |
-| Hacker News | `news.ycombinator.com` |
-| VentureBeat | `venturebeat.com` |
-| Techmeme | `techmeme.com` |
-| TechRadar | `techradar.com` |
-| ZDNET | `zdnet.com` |
-| 9to5Google | `9to5google.com` |
-| WABetaInfo | `wabetainfo.com` |
-| TestingCatalog | `testingcatalog.com` |
-| AI News | `artificialintelligence-news.com` |
-| Unite.AI | `unite.ai` |
-| The Decoder | `the-decoder.com` |
-| SiliconANGLE | `siliconangle.com` |
-| Android Authority | `androidauthority.com` |
-| MacRumors | `macrumors.com` |
+- **TechCrunch** — `techcrunch.com`
+- **The Verge** — `theverge.com`
+- **WIRED** — `wired.com`
+- **Ars Technica** — `arstechnica.com`
+- **Engadget** — `engadget.com`
+- **MIT Technology Review** — `technologyreview.com`
+- **Hacker News** — `news.ycombinator.com`
+- **VentureBeat** — `venturebeat.com`
+- **Techmeme** — `techmeme.com`
+- **TechRadar** — `techradar.com`
+- **ZDNET** — `zdnet.com`
+- **9to5Google** — `9to5google.com`
+- **WABetaInfo** — `wabetainfo.com`
+- **TestingCatalog** — `testingcatalog.com`
+- **AI News** — `artificialintelligence-news.com`
+- **Unite.AI** — `unite.ai`
+- **The Decoder** — `the-decoder.com`
+- **SiliconANGLE** — `siliconangle.com`
+- **Android Authority** — `androidauthority.com`
+- **MacRumors** — `macrumors.com`
+
 
 RSS is attempted first. Google News RSS and Exa provide gap-fill discovery using the same allowed tech domains.
 
@@ -270,12 +270,11 @@ python main.py
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Runtime | GitHub Actions |
-| Language | Python |
-| Publishing | Telegram Bot API |
-| Editorial AI | Cerebras |
+- **Runtime** — GitHub Actions
+- **Language** — Python
+- **Publishing** — Telegram Bot API
+- **Editorial AI** — Cerebras
+
 
 ## Author
 
@@ -285,14 +284,13 @@ python main.py
 
 ## Features
 
-| Feature | What it does |
-| --- | --- |
-| Discovery | Finds fresh the tech newsroom stories from trusted sources |
-| Editorial ranking | Scores and selects only high-value items |
-| Verification | Checks facts and sources before publishing |
-| Image cards | Clean photo cards with source branding |
-| Scheduling | Runs automatically on GitHub Actions |
-| Deduplication | Never repeats the same story |
+- **Discovery** — Finds fresh the tech newsroom stories from trusted sources
+- **Editorial ranking** — Scores and selects only high-value items
+- **Verification** — Checks facts and sources before publishing
+- **Image cards** — Clean photo cards with source branding
+- **Scheduling** — Runs automatically on GitHub Actions
+- **Deduplication** — Never repeats the same story
+
 
 ## How it works
 
