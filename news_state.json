@@ -1,142 +1,142 @@
 {
   "feeds": {
     "https://techcrunch.com/feed/": {
-      "etag": "W/\"cba67bdcaa8a3c3aef089d8a903ad191\"",
-      "last_modified": "Wed, 30 Dec 2026 19:35:35 GMT",
-      "last_checked": "2026-12-31T21:57:35.428895+06:00",
+      "etag": "W/\"4bb7fe80c8ca693d728ae6c76ba435f0\"",
+      "last_modified": "Thu, 31 Dec 2026 21:41:48 GMT",
+      "last_checked": "2027-01-01T03:45:03.966881+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.theverge.com/rss/index.xml": {
-      "etag": "W/\"5de0ca115de1fd3f488eedd582ff88c0\"",
+      "etag": "W/\"1d9a2b5460a481ed26121b127397b845\"",
       "last_modified": null,
-      "last_checked": "2026-12-31T21:57:35.543485+06:00",
+      "last_checked": "2027-01-01T03:45:04.152070+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.wired.com/feed/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T21:57:35.706037+06:00",
+      "last_checked": "2027-01-01T03:45:04.298423+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://feeds.arstechnica.com/arstechnica/index": {
-      "etag": "\"a1b53e4a0216aabc19c7a89343d27fd1\"",
-      "last_modified": "Thu, 31 Dec 2026 13:00:55 GMT",
-      "last_checked": "2026-12-31T21:57:35.890671+06:00",
+      "etag": "\"bda85cc1299e29da19ae4de441ab8bb3\"",
+      "last_modified": "Thu, 31 Dec 2026 20:30:27 GMT",
+      "last_checked": "2027-01-01T03:45:04.520586+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.engadget.com/rss.xml": {
-      "etag": "\"bf69675d0914103f0bd5f2383e36c302\"",
-      "last_modified": "Thu, 31 Dec 2026 10:45:00 GMT",
-      "last_checked": "2026-12-31T21:57:36.062186+06:00",
+      "etag": "\"789453067c6d7db8e5ed30658f84b946\"",
+      "last_modified": "Thu, 31 Dec 2026 16:00:00 GMT",
+      "last_checked": "2027-01-01T03:45:04.717777+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.technologyreview.com/feed/": {
       "etag": "W/\"d4171b0cc2a3412632a61b19454d1110\"",
       "last_modified": "Thu, 31 Dec 2026 10:00:10 GMT",
-      "last_checked": "2026-12-31T21:57:36.187025+06:00",
+      "last_checked": "2027-01-01T03:45:04.847784+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://news.ycombinator.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T21:57:36.379019+06:00",
+      "last_checked": "2027-01-01T03:45:04.995626+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://venturebeat.com/feed/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T21:57:57.617012+06:00",
-      "fail_count": 346,
+      "last_checked": "2027-01-01T03:45:26.355833+06:00",
+      "fail_count": 347,
       "alerted": true
     },
     "https://www.techmeme.com/feed.xml": {
-      "etag": "W/\"5821-663efa3076732\"",
-      "last_modified": "Thu, 31 Dec 2026 15:25:43 GMT",
-      "last_checked": "2026-12-31T21:57:58.099280+06:00",
+      "etag": "W/\"4f17-663f4e0480e64\"",
+      "last_modified": "Thu, 31 Dec 2026 21:40:46 GMT",
+      "last_checked": "2027-01-01T03:45:26.755804+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.techradar.com/feeds/articletype/news": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-31T21:57:58.388222+06:00",
+      "last_checked": "2027-01-01T03:45:26.967753+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.zdnet.com/news/rss.xml": {
-      "etag": "W/\"6ed05b2d511d74d38654c1ac8b4dd3e2\"",
-      "last_modified": "Thu, 31 Dec 2026 14:44:24 GMT",
-      "last_checked": "2026-12-31T21:57:58.645492+06:00",
+      "etag": "W/\"2dcca36323f8b4775b00dcf95982c9fb\"",
+      "last_modified": "Thu, 31 Dec 2026 21:00:14 GMT",
+      "last_checked": "2027-01-01T03:45:27.398023+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://9to5google.com/feed/": {
-      "etag": "W/\"fefee75aa2d6d8268dd67cde94f7c3b2\"",
-      "last_modified": "Thu, 31 Dec 2026 15:51:30 GMT",
-      "last_checked": "2026-12-31T21:57:58.762399+06:00",
+      "etag": "W/\"8e92f4fcde71be37dc413e6bd63adbcf\"",
+      "last_modified": "Thu, 31 Dec 2026 19:09:30 GMT",
+      "last_checked": "2027-01-01T03:45:27.548870+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://wabetainfo.com/feed/": {
       "etag": "\"7e8a7e40bb926ffd70ec782095054042-gzip\"",
       "last_modified": "Thu, 31 Dec 2026 01:19:23 GMT",
-      "last_checked": "2026-12-31T21:57:59.591875+06:00",
+      "last_checked": "2027-01-01T03:45:28.509993+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.testingcatalog.com/feed/": {
       "etag": "W/\"142dc-Jou3RnLWf3SU6SXZOg2mz2veL60\"",
       "last_modified": null,
-      "last_checked": "2026-12-31T21:57:59.747441+06:00",
+      "last_checked": "2027-01-01T03:45:28.833133+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.artificialintelligence-news.com/feed/": {
       "etag": "\"cd8cbe1fef0e10c2eef0af3ac2847598\"",
       "last_modified": "Thu, 24 Sep 2026 16:09:03 GMT",
-      "last_checked": "2026-12-31T21:58:21.519262+06:00",
-      "fail_count": 10,
+      "last_checked": "2027-01-01T03:45:51.078196+06:00",
+      "fail_count": 11,
       "alerted": true
     },
     "https://unite.ai/feed/": {
-      "etag": "W/\"rss2-bb692c7dda8c19a8665324267b2c483a9c8b60d5623502149379f812ae567651\"",
-      "last_modified": "Thu, 31 Dec 2026 15:39:02 GMT",
-      "last_checked": "2026-12-31T21:58:21.854934+06:00",
+      "etag": "W/\"rss2-480044ac977aaa16bc77223b49d1967172e108342f972772b4bf33cb9a1c566a\"",
+      "last_modified": "Thu, 31 Dec 2026 21:28:01 GMT",
+      "last_checked": "2027-01-01T03:45:51.503297+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://the-decoder.com/feed/": {
       "etag": "\"4b2a5b99f71f9b1cdc003a86c926e591\"",
       "last_modified": "Thu, 31 Dec 2026 14:01:08 GMT",
-      "last_checked": "2026-12-31T21:58:22.498594+06:00",
+      "last_checked": "2027-01-01T03:45:52.269335+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://siliconangle.com/feed/": {
-      "etag": "\"2a322baa00f3ac583d80a01270a2ada9\"",
-      "last_modified": "Thu, 31 Dec 2026 15:51:10 GMT",
-      "last_checked": "2026-12-31T21:58:23.011402+06:00",
+      "etag": "\"547fdc591077826fb9434605ac07a014\"",
+      "last_modified": "Thu, 31 Dec 2026 21:25:48 GMT",
+      "last_checked": "2027-01-01T03:45:52.712438+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.androidauthority.com/feed/": {
       "etag": "W/\"46a5d19600c001d00836c1cb07eb8b4a\"",
       "last_modified": "Thu, 31 Dec 2026 10:00:35 GMT",
-      "last_checked": "2026-12-31T21:58:23.151084+06:00",
+      "last_checked": "2027-01-01T03:45:52.919531+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.macrumors.com/macrumors.xml": {
       "etag": null,
-      "last_modified": "Thu, 31 Dec 2026 15:14:04 GMT",
-      "last_checked": "2026-12-31T21:58:23.438589+06:00",
+      "last_modified": "Thu, 31 Dec 2026 20:57:15 GMT",
+      "last_checked": "2027-01-01T03:45:53.189561+06:00",
       "fail_count": 0,
       "alerted": false
     }
@@ -156,231 +156,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-08T05:33:24.506587+06:00",
-      "last_seen": "2026-12-31T21:57:36.385651+06:00"
-    },
-    "techcrunch.com/2026/12/26/its-a-tough-time-for-influencers": {
-      "title": "It’s a tough time for influencers",
-      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "canonical": "techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
-      "published_dt": "2026-12-27T02:56:38+06:00",
-      "published_date": "2026-12-27T02:56:38+06:00",
-      "source": "TechCrunch",
-      "region": "Tech",
-      "excerpt": "There’s been a sharp downturn in the financial prospects for most influencers.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T12:49:58.431285+06:00",
-      "last_seen": "2026-12-28T01:24:51.815764+06:00"
-    },
-    "techmeme.com/261227/p5": {
-      "title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
-      "url": "https://www.techmeme.com/261227/p5#a261227p5",
-      "canonical": "techmeme.com/261227/p5",
-      "published_dt": "2026-12-27T12:30:45+06:00",
-      "published_date": "2026-12-27T12:30:45+06:00",
-      "source": "Techmeme",
-      "region": "Tech",
-      "excerpt": "Bloomberg : Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan —  Hackers using AI tools attacked settlement accounts linked to more than 50 third-party payment institutions in China …",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T12:50:20.155615+06:00",
-      "last_seen": "2026-12-28T01:25:13.815228+06:00"
-    },
-    "techmeme.com/261227/p4": {
-      "title": "USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids' firm sues with his patents (Mike Masnick/Techdirt)",
-      "url": "https://www.techmeme.com/261227/p4#a261227p4",
-      "canonical": "techmeme.com/261227/p4",
-      "published_dt": "2026-12-27T12:25:00+06:00",
-      "published_date": "2026-12-27T12:25:00+06:00",
-      "source": "Techmeme",
-      "region": "Tech",
-      "excerpt": "Mike Masnick / Techdirt : USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids' firm sues with his patents —  Over the past couple years we've been covering how the Trump US Patent and Trademark Office (USPTO), a part of the Commerce Department …",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T12:50:20.155860+06:00",
-      "last_seen": "2026-12-28T01:25:13.815443+06:00"
-    },
-    "techmeme.com/261227/p3": {
-      "title": "Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle's Arc blockchain (Ben Weiss/Bloomberg)",
-      "url": "https://www.techmeme.com/261227/p3#a261227p3",
-      "canonical": "techmeme.com/261227/p3",
-      "published_dt": "2026-12-27T12:20:01+06:00",
-      "published_date": "2026-12-27T12:20:01+06:00",
-      "source": "Techmeme",
-      "region": "Tech",
-      "excerpt": "Ben Weiss / Bloomberg : Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle's Arc blockchain —  Stablecoin issuer Circle Internet Group Inc. is committing $300 million to a partnership with Variational Research that will bring …",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T12:50:20.156126+06:00",
-      "last_seen": "2026-12-28T01:25:13.815683+06:00"
-    },
-    "techmeme.com/261227/p2": {
-      "title": "Kawasaki Heavy Industries' CEO calls humanoids \"almost meaningless\" in mass production tasks, arguing general-purpose robots cannot beat specialized hardware (Harry Dempsey/Financial Times)",
-      "url": "https://www.techmeme.com/261227/p2#a261227p2",
-      "canonical": "techmeme.com/261227/p2",
-      "published_dt": "2026-12-27T12:15:44+06:00",
-      "published_date": "2026-12-27T12:15:44+06:00",
-      "source": "Techmeme",
-      "region": "Tech",
-      "excerpt": "Harry Dempsey / Financial Times : Kawasaki Heavy Industries' CEO calls humanoids “almost meaningless” in mass production tasks, arguing general-purpose robots cannot beat specialized hardware —  Robots' ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T12:50:20.156384+06:00",
-      "last_seen": "2026-12-28T01:25:13.816140+06:00"
-    },
-    "techmeme.com/261227/p1": {
-      "title": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)",
-      "url": "https://www.techmeme.com/261227/p1#a261227p1",
-      "canonical": "techmeme.com/261227/p1",
-      "published_dt": "2026-12-27T11:50:01+06:00",
-      "published_date": "2026-12-27T11:50:01+06:00",
-      "source": "Techmeme",
-      "region": "Tech",
-      "excerpt": "Bloomberg : SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies —  SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule, as competition …",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T12:50:20.156645+06:00",
-      "last_seen": "2026-12-28T01:25:13.816419+06:00"
-    },
-    "techmeme.com/261226/p10": {
-      "title": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
-      "url": "https://www.techmeme.com/261226/p10#a261226p10",
-      "canonical": "techmeme.com/261226/p10",
-      "published_dt": "2026-12-27T07:10:01+06:00",
-      "published_date": "2026-12-27T07:10:01+06:00",
-      "source": "Techmeme",
-      "region": "Tech",
-      "excerpt": "Christine Murray / Financial Times : A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports —  US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T12:50:20.156901+06:00",
-      "last_seen": "2026-12-28T01:25:13.816689+06:00"
-    },
-    "techmeme.com/261226/p9": {
-      "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
-      "url": "https://www.techmeme.com/261226/p9#a261226p9",
-      "canonical": "techmeme.com/261226/p9",
-      "published_dt": "2026-12-27T02:10:03+06:00",
-      "published_date": "2026-12-27T02:10:03+06:00",
-      "source": "Techmeme",
-      "region": "Tech",
-      "excerpt": "Steven Troughton-Smith / High Caffeine Content : AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry —  Traditionally over the holiday season I tend to take some time out and catch up on all the games I missed during the year.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T12:50:20.157148+06:00",
-      "last_seen": "2026-12-28T01:25:13.816942+06:00"
-    },
-    "techradar.com/pro/the-last-several-weeks-have-been-incredibly-difficult-for-you-and-humbling-for-me-i-let-you-down-nvidia-ceo-jensen-huang-tells-employees-he-will-work-tirelessly-to-rebuild-trust-in-2027": {
-      "title": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
-      "url": "https://www.techradar.com/pro/the-last-several-weeks-have-been-incredibly-difficult-for-you-and-humbling-for-me-i-let-you-down-nvidia-ceo-jensen-huang-tells-employees-he-will-work-tirelessly-to-rebuild-trust-in-2027",
-      "canonical": "techradar.com/pro/the-last-several-weeks-have-been-incredibly-difficult-for-you-and-humbling-for-me-i-let-you-down-nvidia-ceo-jensen-huang-tells-employees-he-will-work-tirelessly-to-rebuild-trust-in-2027",
-      "published_dt": "2026-12-27T06:20:00+06:00",
-      "published_date": "2026-12-27T06:20:00+06:00",
-      "source": "TechRadar",
-      "region": "Tech",
-      "excerpt": "Jensen Huang promises stronger internal controls at Nvidia following personal controversies, leadership uncertainty and congressional investigations into suspected restricted semiconductor exports.",
-      "image": "https://cdn.mos.cms.futurecdn.net/Gj6FC8sbfFe3MUp4FZwMJ5-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T12:50:20.572808+06:00",
-      "last_seen": "2026-12-28T01:25:14.231207+06:00"
-    },
-    "techradar.com/gaming/nyt-connections-today-answers-hints-27-december-2026": {
-      "title": "NYT Connections hints and answers for Sunday, December 27 (game #1295)",
-      "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-27-december-2026",
-      "canonical": "techradar.com/gaming/nyt-connections-today-answers-hints-27-december-2026",
-      "published_dt": "2026-12-27T06:00:00+06:00",
-      "published_date": "2026-12-27T06:00:00+06:00",
-      "source": "TechRadar",
-      "region": "Tech",
-      "excerpt": "Looking for NYT Connections answers and hints? Here's all you need to know to solve today's game, plus my commentary on the puzzles.",
-      "image": "https://cdn.mos.cms.futurecdn.net/RCGfdf3yhQ9W3MHbTRT6yk-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T12:50:20.572903+06:00",
-      "last_seen": "2026-12-28T01:25:14.231349+06:00"
-    },
-    "techradar.com/computing/websites-apps/quordle-today-answers-clues-27-december-2026": {
-      "title": "Quordle hints and answers for Sunday, December 27 (game #1798)",
-      "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-27-december-2026",
-      "canonical": "techradar.com/computing/websites-apps/quordle-today-answers-clues-27-december-2026",
-      "published_dt": "2026-12-27T06:00:00+06:00",
-      "published_date": "2026-12-27T06:00:00+06:00",
-      "source": "TechRadar",
-      "region": "Tech",
-      "excerpt": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
-      "image": "https://cdn.mos.cms.futurecdn.net/4XP9iNbdvkijJyZnzx3WoL-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T12:50:20.572986+06:00",
-      "last_seen": "2026-12-28T01:25:14.231416+06:00"
-    },
-    "techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-27-december-2026": {
-      "title": "NYT Strands hints and answers for Sunday, December 27 (game #1029)",
-      "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-27-december-2026",
-      "canonical": "techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-27-december-2026",
-      "published_dt": "2026-12-27T06:00:00+06:00",
-      "published_date": "2026-12-27T06:00:00+06:00",
-      "source": "TechRadar",
-      "region": "Tech",
-      "excerpt": "Looking for NYT Strands answers and hints? Here's all you need to know to solve today's game, including the spangram.",
-      "image": "https://cdn.mos.cms.futurecdn.net/XrpFgcngWrtXQscKdLLAZB-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T12:50:20.573062+06:00",
-      "last_seen": "2026-12-28T01:25:14.231280+06:00"
-    },
-    "9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak": {
-      "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
-      "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
-      "canonical": "9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak",
-      "published_dt": "2026-12-27T08:05:00+06:00",
-      "published_date": "2026-12-27T08:05:00+06:00",
-      "source": "9to5Google",
-      "region": "Tech",
-      "excerpt": "A new leak reveals Samsung’s color choices for the upcoming Galaxy S27 Ultra along with the potential of another February launch window. more…",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T12:50:20.747052+06:00",
-      "last_seen": "2026-12-28T01:25:14.358063+06:00"
-    },
-    "9to5google.com/2026/12/26/google-store-pixel-11-holiday": {
-      "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
-      "url": "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/",
-      "canonical": "9to5google.com/2026/12/26/google-store-pixel-11-holiday",
-      "published_dt": "2026-12-27T04:52:00+06:00",
-      "published_date": "2026-12-27T04:52:00+06:00",
-      "source": "9to5Google",
-      "region": "Tech",
-      "excerpt": "Following Black Friday and Cyber Monday , the US Google Store on Sunday rolled out what should be the final holiday discounts for the Pixel 11 series and Pixel Watch 5. more…",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T12:50:20.747261+06:00",
-      "last_seen": "2026-12-28T01:25:14.358253+06:00"
+      "last_seen": "2027-01-01T03:45:05.006201+06:00"
     },
     "theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on": {
       "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
@@ -542,54 +318,6 @@
       "first_seen": "2026-12-27T20:12:30.969442+06:00",
       "last_seen": "2026-12-28T13:42:04.910982+06:00"
     },
-    "techmeme.com/261227/p8": {
-      "title": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)",
-      "url": "https://www.techmeme.com/261227/p8#a261227p8",
-      "canonical": "techmeme.com/261227/p8",
-      "published_dt": "2026-12-27T19:00:13+06:00",
-      "published_date": "2026-12-27T19:00:13+06:00",
-      "source": "Techmeme",
-      "region": "Tech",
-      "excerpt": "Humza Jilani / New York Times : Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions —  The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure.  Now the countries face a turn in the politics of access to U.S. tech.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:12:53.205622+06:00",
-      "last_seen": "2026-12-28T01:25:13.814454+06:00"
-    },
-    "techmeme.com/261227/p7": {
-      "title": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times)",
-      "url": "https://www.techmeme.com/261227/p7#a261227p7",
-      "canonical": "techmeme.com/261227/p7",
-      "published_dt": "2026-12-27T16:01:03+06:00",
-      "published_date": "2026-12-27T16:01:03+06:00",
-      "source": "Techmeme",
-      "region": "Tech",
-      "excerpt": "Tabby Kinder / Financial Times : Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX —  Financial institutions are under particularly intense fire amid soaring corporate cyber breaches because of the money they hold.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:12:53.206015+06:00",
-      "last_seen": "2026-12-28T01:25:13.814710+06:00"
-    },
-    "techmeme.com/261227/p6": {
-      "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times)",
-      "url": "https://www.techmeme.com/261227/p6#a261227p6",
-      "canonical": "techmeme.com/261227/p6",
-      "published_dt": "2026-12-27T13:01:41+06:00",
-      "published_date": "2026-12-27T13:01:41+06:00",
-      "source": "Techmeme",
-      "region": "Tech",
-      "excerpt": "Dylan Freedman / New York Times : A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release —  Puzzle games created by A.I. researcher François Chollet, collectively called ARC-AGI-3, designed to test the problem-solving skills of A.I. agents.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:12:53.206397+06:00",
-      "last_seen": "2026-12-28T01:25:13.814964+06:00"
-    },
     "techradar.com/audio/turntables/i-set-pro-jects-new-vc-e-mini-record-vacuum-cleaner-on-my-dusty-second-hand-records-and-i-loved-what-i-saw-almost-as-much-as-my-cat-did": {
       "title": "How to clean your vinyl and keep your turntable healthy, with Pro-Ject's mini cleaner",
       "url": "https://www.techradar.com/audio/turntables/i-set-pro-jects-new-vc-e-mini-record-vacuum-cleaner-on-my-dusty-second-hand-records-and-i-loved-what-i-saw-almost-as-much-as-my-cat-did",
@@ -686,38 +414,6 @@
       "first_seen": "2026-12-27T20:12:53.768787+06:00",
       "last_seen": "2026-12-28T13:42:27.153571+06:00"
     },
-    "9to5google.com/2026/12/27/android-2026-year-in-review": {
-      "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
-      "url": "https://9to5google.com/2026/12/27/android-2026-year-in-review/",
-      "canonical": "9to5google.com/2026/12/27/android-2026-year-in-review",
-      "published_dt": "2026-12-27T20:00:00+06:00",
-      "published_date": "2026-12-27T20:00:00+06:00",
-      "source": "9to5Google",
-      "region": "Tech",
-      "excerpt": "“Latest” and “greatest” officially split in 2026, at least in the tech world, as the AI era has impacts beyond the persistent chatbot that’s in literally every corner of our digital lives. On the Android side of things, it was easy to focus on the bad, but there were actually some pretty big highlights this year and, as we look on to a rough 2027, let’s look back at some of the good things. 9to5Google Weekender by Ben Schoon is a part of our free newsletter that also includes ‘Inbox,’ a twice-weekly roundup of key stories from around the web by Daniel Bader. Sign up here to get Weekender delivered to your inbox every Sunday along with ‘Inbox’ on Tuesday and Thursday. You can find past issues here . Sign up below to access the web version. more…",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:12:54.009251+06:00",
-      "last_seen": "2026-12-28T01:25:14.357744+06:00"
-    },
-    "9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores": {
-      "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
-      "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/",
-      "canonical": "9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores",
-      "published_dt": "2026-12-27T18:00:00+06:00",
-      "published_date": "2026-12-27T18:00:00+06:00",
-      "source": "9to5Google",
-      "region": "Tech",
-      "excerpt": "After holding out on the tech for years, Walmart finally rolled out NFC tap-to-pay support in stores this year and, now, it’s also adding Google Pay support to its Android app (and Apple Pay on iPhone). more…",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:12:54.009505+06:00",
-      "last_seen": "2026-12-28T01:25:14.357911+06:00"
-    },
     "testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch": {
       "title": "Grok 4.8 Artificial Analysis scores revealed before launch",
       "url": "https://www.testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch/",
@@ -765,40 +461,6 @@
       "status": "pending",
       "first_seen": "2026-12-27T20:13:18.421281+06:00",
       "last_seen": "2026-12-28T13:42:51.966503+06:00"
-    },
-    "techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers": {
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "canonical": "techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
-      "published_dt": "2026-12-27T23:18:49+06:00",
-      "published_date": "2026-12-27T23:18:49+06:00",
-      "source": "TechCrunch",
-      "region": "Tech",
-      "excerpt": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-28T01:24:51.815373+06:00",
-      "last_seen": "2026-12-28T01:24:51.815376+06:00",
-      "posted_at": "2026-12-28T01:43:56.227930+06:00"
-    },
-    "techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert": {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "canonical": "techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
-      "published_dt": "2026-12-27T23:00:00+06:00",
-      "published_date": "2026-12-27T23:00:00+06:00",
-      "source": "TechCrunch",
-      "region": "Tech",
-      "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-28T01:24:51.815481+06:00",
-      "last_seen": "2026-12-28T01:24:51.815483+06:00",
-      "posted_at": "2026-12-28T01:43:46.140995+06:00"
     },
     "techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield": {
       "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
@@ -864,294 +526,6 @@
       "first_seen": "2026-12-28T01:24:52.043985+06:00",
       "last_seen": "2026-12-28T13:42:05.116003+06:00"
     },
-    "engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop": {
-      "title": "This annoying MacBook Pro desktop feature has an easy fix",
-      "url": "https://www.engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop/",
-      "canonical": "engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop",
-      "published_dt": "2026-12-28T01:00:00+06:00",
-      "published_date": "2026-12-28T01:00:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "By default, recent versions of macOS will hide all open windows when you click on the desktop. Not a fan? It's thankfully very easy to change.",
-      "image": "https://www.engadget.com/img/gallery/this-annoying-macbook-pro-desktop-feature-has-an-easy-fix/l-intro-1797922158.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.044067+06:00",
-      "last_seen": "2026-12-28T01:24:52.044069+06:00"
-    },
-    "engadget.com/2354109/android-phones-most-similar-nothing-phone-4a-pro": {
-      "title": "Which Android phones are most similar to the Nothing Phone 4a Pro?",
-      "url": "https://www.engadget.com/2354109/android-phones-most-similar-nothing-phone-4a-pro/",
-      "canonical": "engadget.com/2354109/android-phones-most-similar-nothing-phone-4a-pro",
-      "published_dt": "2026-12-28T00:45:00+06:00",
-      "published_date": "2026-12-28T00:45:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "Nothing's Phone 4a Pro circles the $500 price point, but what are your other options?",
-      "image": "https://www.engadget.com/img/gallery/which-android-phones-are-most-similar-to-the-nothing-phone-4a-pro/l-intro-1797417983.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.044143+06:00",
-      "last_seen": "2026-12-28T01:24:52.044144+06:00"
-    },
-    "engadget.com/2354105/how-to-use-playstation-5-controller-pc-with-haptics": {
-      "title": "How to use your PlayStation 5 controller on a PC (and keep the haptics)",
-      "url": "https://www.engadget.com/2354105/how-to-use-playstation-5-controller-pc-with-haptics/",
-      "canonical": "engadget.com/2354105/how-to-use-playstation-5-controller-pc-with-haptics",
-      "published_dt": "2026-12-28T00:30:00+06:00",
-      "published_date": "2026-12-28T00:30:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "It's time to bring haptics to your controller even when you're gaming on a PC.",
-      "image": "https://www.engadget.com/img/gallery/how-to-use-your-playstation-5-controller-on-a-pc-and-keep-the-haptics/l-intro-1797415161.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.044229+06:00",
-      "last_seen": "2026-12-28T01:24:52.044231+06:00"
-    },
-    "engadget.com/2354102/why-doesnt-lg-make-phones-anymore": {
-      "title": "Why doesn't LG make phones anymore?",
-      "url": "https://www.engadget.com/2354102/why-doesnt-lg-make-phones-anymore/",
-      "canonical": "engadget.com/2354102/why-doesnt-lg-make-phones-anymore",
-      "published_dt": "2026-12-28T00:15:00+06:00",
-      "published_date": "2026-12-28T00:15:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "From the G5 to the Wing, LG prioritized innovation over mainstream ideas.",
-      "image": "https://www.engadget.com/img/gallery/why-doesnt-lg-make-phones-anymore/l-intro-1797359476.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.044299+06:00",
-      "last_seen": "2026-12-28T01:24:52.044300+06:00"
-    },
-    "engadget.com/2354318/important-chatgpt-security-settings-should-be-using": {
-      "title": "The important ChatGPT security settings you should be using",
-      "url": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
-      "canonical": "engadget.com/2354318/important-chatgpt-security-settings-should-be-using",
-      "published_dt": "2026-12-28T00:15:00+06:00",
-      "published_date": "2026-12-28T00:15:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "Turn off ChatGPT's memory, personalized ads, location tracking and app connections in minutes. A step-by-step guide to the privacy settings that matter.",
-      "image": "https://www.engadget.com/img/gallery/the-important-chatgpt-security-settings-you-should-be-using/l-intro-1797502304.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.044367+06:00",
-      "last_seen": "2026-12-28T01:24:52.044369+06:00"
-    },
-    "engadget.com/2353616/budget-friendly-ways-speed-up-old-pc": {
-      "title": "3 budget-friendly ways to speed up your old PC",
-      "url": "https://www.engadget.com/2353616/budget-friendly-ways-speed-up-old-pc/",
-      "canonical": "engadget.com/2353616/budget-friendly-ways-speed-up-old-pc",
-      "published_dt": "2026-12-28T00:00:00+06:00",
-      "published_date": "2026-12-28T00:00:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "There's never been a worse time to buy a new PC, but there are some free and reasonably affordable ways to make your old one feel a bit perkier.",
-      "image": "https://www.engadget.com/img/gallery/3-budget-friendly-ways-to-speed-up-your-old-pc/l-intro-1797909800.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.044436+06:00",
-      "last_seen": "2026-12-28T01:24:52.044438+06:00"
-    },
-    "engadget.com/2356816/tech-gift-you-dont-want-return-deadlines-closer-than-you-think": {
-      "title": "Got a tech gift you don't want? The return deadlines are closer than you think",
-      "url": "https://www.engadget.com/2356816/tech-gift-you-dont-want-return-deadlines-closer-than-you-think/",
-      "canonical": "engadget.com/2356816/tech-gift-you-dont-want-return-deadlines-closer-than-you-think",
-      "published_dt": "2026-12-27T23:45:00+06:00",
-      "published_date": "2026-12-27T23:45:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "Don't procrastinate bringing in those gifts you want to return.",
-      "image": "https://www.engadget.com/img/gallery/got-a-tech-gift-you-dont-want-the-return-deadlines-are-closer-than-you-think/l-intro-1798315078.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.044504+06:00",
-      "last_seen": "2026-12-28T01:24:52.044505+06:00"
-    },
-    "engadget.com/2354085/build-pc-similar-steam-deck-how-much-it-would-cost": {
-      "title": "How much would it cost to build a PC similar to the Steam Deck?",
-      "url": "https://www.engadget.com/2354085/build-pc-similar-steam-deck-how-much-it-would-cost/",
-      "canonical": "engadget.com/2354085/build-pc-similar-steam-deck-how-much-it-would-cost",
-      "published_dt": "2026-12-27T23:30:00+06:00",
-      "published_date": "2026-12-27T23:30:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "If you want to build a PC like the Steam Deck, you have to factor in several costs that make the Steam Deck a better value than you may realize.",
-      "image": "https://www.engadget.com/img/gallery/how-much-would-it-cost-to-build-a-pc-similar-to-the-steam-deck/l-intro-1797954413.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.044569+06:00",
-      "last_seen": "2026-12-28T01:24:52.044571+06:00"
-    },
-    "engadget.com/2353644/youtube-messaging-feature-doxxing-risk-change-channel-visibility-setting": {
-      "title": "YouTube's new messaging feature can doxx you if you don't change this one setting",
-      "url": "https://www.engadget.com/2353644/youtube-messaging-feature-doxxing-risk-change-channel-visibility-setting/",
-      "canonical": "engadget.com/2353644/youtube-messaging-feature-doxxing-risk-change-channel-visibility-setting",
-      "published_dt": "2026-12-27T23:15:00+06:00",
-      "published_date": "2026-12-27T23:15:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "Messaging is back on YouTube, but Google's implementation comes with a generous helping of \"privacy nightmare\" on the side. Here's what to do.",
-      "image": "https://www.engadget.com/img/gallery/youtubes-new-messaging-feature-can-doxx-you-if-you-dont-change-this-one-setting/l-intro-1797919760.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.044649+06:00",
-      "last_seen": "2026-12-28T01:24:52.044651+06:00"
-    },
-    "engadget.com/2352443/which-electronics-to-clean-with-isopropyl-alcohol": {
-      "title": "The electronics you can (and can't) clean with isopropyl alcohol",
-      "url": "https://www.engadget.com/2352443/which-electronics-to-clean-with-isopropyl-alcohol/",
-      "canonical": "engadget.com/2352443/which-electronics-to-clean-with-isopropyl-alcohol",
-      "published_dt": "2026-12-27T23:15:00+06:00",
-      "published_date": "2026-12-27T23:15:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "Isopropyl alcohol should be part of your electronics cleaning kit, but don't use it on everything without thinking first.",
-      "image": "https://www.engadget.com/img/gallery/the-electronics-you-can-and-cant-clean-with-isopropyl-alcohol/l-intro-1797356273.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.044718+06:00",
-      "last_seen": "2026-12-28T01:24:52.044720+06:00"
-    },
-    "engadget.com/2353403/ios-27-upgrades-for-older-iphones": {
-      "title": "5 iOS 27 upgrades for older iPhones that make updating worth it",
-      "url": "https://www.engadget.com/2353403/ios-27-upgrades-for-older-iphones/",
-      "canonical": "engadget.com/2353403/ios-27-upgrades-for-older-iphones",
-      "published_dt": "2026-12-27T23:02:00+06:00",
-      "published_date": "2026-12-27T23:02:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "Think iOS 27 has little to offer your older iPhone? These five overlooked upgrades tackle everyday annoyances and might just change your mind.",
-      "image": "https://www.engadget.com/img/gallery/5-ios-27-upgrades-for-older-iphones-that-make-updating-worth-it/l-intro-1797889852.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.044786+06:00",
-      "last_seen": "2026-12-28T01:24:52.044788+06:00"
-    },
-    "engadget.com/2353380/can-ios-27-3-guess-age-based-on-health-habits": {
-      "title": "Can iOS 27.3 accurately guess your age based on your health habits?",
-      "url": "https://www.engadget.com/2353380/can-ios-27-3-guess-age-based-on-health-habits/",
-      "canonical": "engadget.com/2353380/can-ios-27-3-guess-age-based-on-health-habits",
-      "published_dt": "2026-12-27T22:45:00+06:00",
-      "published_date": "2026-12-27T22:45:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "Apple's new Health Age measurement looks at data collected in the Health app and from your Apple Watch to determine how you're aging.",
-      "image": "https://www.engadget.com/img/gallery/can-ios-27-3-accurately-guess-your-age-based-on-your-health-habits/l-intro-1797888974.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.044854+06:00",
-      "last_seen": "2026-12-28T01:24:52.044855+06:00"
-    },
-    "engadget.com/2353363/what-nas-used-for-worth-having-home-explained": {
-      "title": "What is NAS used for and is it worth having in your home?",
-      "url": "https://www.engadget.com/2353363/what-nas-used-for-worth-having-home-explained/",
-      "canonical": "engadget.com/2353363/what-nas-used-for-worth-having-home-explained",
-      "published_dt": "2026-12-27T22:30:00+06:00",
-      "published_date": "2026-12-27T22:30:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "A home NAS has multiple potential uses, but you have to consider the different types of network attached storage before you make a purchase.",
-      "image": "https://www.engadget.com/img/gallery/what-is-nas-used-for-and-is-it-worth-having-in-your-home/l-intro-1797442830.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.045079+06:00",
-      "last_seen": "2026-12-28T01:24:52.045081+06:00"
-    },
-    "engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good": {
-      "title": "Claude may seem a little meaner than ChatGPT, but it's for your own good",
-      "url": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
-      "canonical": "engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good",
-      "published_dt": "2026-12-27T22:15:00+06:00",
-      "published_date": "2026-12-27T22:15:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "Would you rather have a nice chatbot or an accurate one?",
-      "image": "https://www.engadget.com/img/gallery/claude-may-seem-a-little-meaner-than-chatgpt-but-its-for-your-own-good/l-intro-1797455940.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.045147+06:00",
-      "last_seen": "2026-12-28T01:24:52.045148+06:00"
-    },
-    "engadget.com/2353357/bios-pc-update-should-you-do-it-worth-the-risk": {
-      "title": "Should you update your PC's BIOS? Here's when it's worth the risk",
-      "url": "https://www.engadget.com/2353357/bios-pc-update-should-you-do-it-worth-the-risk/",
-      "canonical": "engadget.com/2353357/bios-pc-update-should-you-do-it-worth-the-risk",
-      "published_dt": "2026-12-27T22:00:00+06:00",
-      "published_date": "2026-12-27T22:00:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "We update drivers and applications without a second thought, but BIOS updates can still feel intimidating due to the risks. It can be worth it, though.",
-      "image": "https://www.engadget.com/img/gallery/should-you-update-your-pcs-bios-heres-when-its-worth-the-risk/l-intro-1797484937.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.045228+06:00",
-      "last_seen": "2026-12-28T01:24:52.045230+06:00"
-    },
-    "engadget.com/2353356/why-phone-camera-sees-led-flicker": {
-      "title": "Why your phone's camera picks up the flicker of LED lights",
-      "url": "https://www.engadget.com/2353356/why-phone-camera-sees-led-flicker/",
-      "canonical": "engadget.com/2353356/why-phone-camera-sees-led-flicker",
-      "published_dt": "2026-12-27T21:45:00+06:00",
-      "published_date": "2026-12-27T21:45:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "Filming a TV, a monitor or party lights can ruin the shot, and for some people the same glow brings on headaches long before anyone ever presses record.",
-      "image": "https://www.engadget.com/img/gallery/why-your-phones-camera-picks-up-the-flicker-of-led-lights/l-intro-1797521607.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.045297+06:00",
-      "last_seen": "2026-12-28T01:24:52.045299+06:00"
-    },
-    "engadget.com/2353353/how-to-block-wifi-and-bluetooth-scanning-on-android": {
-      "title": "How to block your Android from always scanning for Wi-Fi and Bluetooth",
-      "url": "https://www.engadget.com/2353353/how-to-block-wifi-and-bluetooth-scanning-on-android/",
-      "canonical": "engadget.com/2353353/how-to-block-wifi-and-bluetooth-scanning-on-android",
-      "published_dt": "2026-12-27T21:30:00+06:00",
-      "published_date": "2026-12-27T21:30:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "Idle Android phones keep checking nearby signals, which can drain battery and weaken privacy. Find out why it happens and which menus on your device control it.",
-      "image": "https://www.engadget.com/img/gallery/how-to-block-your-android-from-always-scanning-for-wi-fi-and-bluetooth/l-intro-1797526620.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.045366+06:00",
-      "last_seen": "2026-12-28T01:24:52.045367+06:00"
-    },
-    "engadget.com/2353351/selling-solar-power-back-to-grid-explained": {
-      "title": "What you need to know about selling solar power back to the grid",
-      "url": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained/",
-      "canonical": "engadget.com/2353351/selling-solar-power-back-to-grid-explained",
-      "published_dt": "2026-12-27T21:15:00+06:00",
-      "published_date": "2026-12-27T21:15:00+06:00",
-      "source": "Engadget",
-      "region": "Tech",
-      "excerpt": "Thinking about roof panels? Before you count on checks from the utility, look at what it costs to plug in and how the evening price of electricity works.",
-      "image": "https://www.engadget.com/img/gallery/what-you-need-to-know-about-selling-solar-power-back-to-the-grid/l-intro-1797530255.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:52.045430+06:00",
-      "last_seen": "2026-12-28T01:24:52.045432+06:00"
-    },
     "techmeme.com/261227/p10": {
       "title": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer)",
       "url": "https://www.techmeme.com/261227/p10#a261227p10",
@@ -1167,22 +541,6 @@
       "status": "pending",
       "first_seen": "2026-12-28T01:25:13.813878+06:00",
       "last_seen": "2026-12-28T13:42:26.487413+06:00"
-    },
-    "techmeme.com/261227/p9": {
-      "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
-      "url": "https://www.techmeme.com/261227/p9#a261227p9",
-      "canonical": "techmeme.com/261227/p9",
-      "published_dt": "2026-12-27T22:15:01+06:00",
-      "published_date": "2026-12-27T22:15:01+06:00",
-      "source": "Techmeme",
-      "region": "Tech",
-      "excerpt": "Google DeepMind : Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy —  Preventing the use of Gemini for breaking widely used cryptographic schemes  —  Modern cryptography underpins the security of the internet …",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:25:13.814164+06:00",
-      "last_seen": "2026-12-28T01:25:13.814166+06:00"
     },
     "techradar.com/pro/trumps-pick-to-lead-space-force-says-the-us-military-is-in-charge-of-starshield-not-spacex-might-elon-musk-have-something-to-say-about-that": {
       "title": "Trump's pick to lead Space Force says the US military is in charge of Starshield, not SpaceX — might Elon Musk have something to say about that?",
@@ -1263,57 +621,6 @@
       "status": "pending",
       "first_seen": "2026-12-28T01:25:14.230703+06:00",
       "last_seen": "2026-12-28T13:42:27.152810+06:00"
-    },
-    "9to5google.com/2026/12/27/gemini-neon-carbon-safeguards": {
-      "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
-      "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
-      "canonical": "9to5google.com/2026/12/27/gemini-neon-carbon-safeguards",
-      "published_dt": "2026-12-28T00:35:44+06:00",
-      "published_date": "2026-12-28T00:35:44+06:00",
-      "source": "9to5Google",
-      "region": "Tech",
-      "excerpt": "On Sunday morning (PT), Google announced that it is making two Gemini updates related to post-quantum cryptography (PQC). more…",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-28T01:25:14.357407+06:00",
-      "last_seen": "2026-12-28T01:25:14.357411+06:00",
-      "posted_at": "2026-12-28T13:49:23.159606+06:00"
-    },
-    "testingcatalog.com/google-deepmind-adds-cryptanalysis-safeguards-to-gemini": {
-      "title": "Google adds cryptanalysis safeguards to Gemini",
-      "url": "https://www.testingcatalog.com/google-deepmind-adds-cryptanalysis-safeguards-to-gemini/",
-      "canonical": "testingcatalog.com/google-deepmind-adds-cryptanalysis-safeguards-to-gemini",
-      "published_dt": "2026-12-27T21:56:47+06:00",
-      "published_date": "2026-12-27T21:56:47+06:00",
-      "source": "TestingCatalog",
-      "region": "Tech",
-      "excerpt": "Google DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon, while defensive security and textbook study stay supported.",
-      "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/2026/12/1687642392390.jpeg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-28T01:25:14.815165+06:00",
-      "last_seen": "2026-12-28T01:25:14.815168+06:00",
-      "posted_at": "2026-12-28T01:44:00.693091+06:00"
-    },
-    "unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks": {
-      "title": "Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks",
-      "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/",
-      "canonical": "unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks",
-      "published_dt": "2026-12-27T21:08:03+06:00",
-      "published_date": "2026-12-27T21:08:03+06:00",
-      "source": "Unite.AI",
-      "region": "Tech",
-      "excerpt": "Google DeepMind has started rolling out safeguards intended to prevent Gemini from being used to break widely used cryptography, currently covering its latest Gemini models, Carbon and Neon. The December 27, 2026 announcement says the guardrails are designed to preserve defensive security, education and other scientific work, while a planned policy update will explicitly prohibit using Google’s models to reduce the security of widely used cryptography. The restrictions target cryptanalysis, the…",
-      "image": "https://www.unite.ai/wp-content/uploads/2026/12/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks.webp",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-28T01:25:15.116858+06:00",
-      "last_seen": "2026-12-28T01:25:15.116861+06:00",
-      "posted_at": "2026-12-28T01:43:50.940490+06:00"
     },
     "techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable": {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -10863,7 +10170,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:39:53.016014+06:00",
-      "last_seen": "2026-12-31T21:57:35.565965+06:00"
+      "last_seen": "2027-01-01T03:45:04.167516+06:00"
     },
     "engadget.com/2360764/trump-signs-death-bets-act": {
       "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
@@ -10879,7 +10186,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:39:53.388635+06:00",
-      "last_seen": "2026-12-31T21:57:36.069493+06:00"
+      "last_seen": "2027-01-01T03:45:04.730312+06:00"
     },
     "engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced": {
       "title": "The TVs from CES 2027 that have been announced so far",
@@ -10895,7 +10202,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:39:53.388714+06:00",
-      "last_seen": "2026-12-31T21:57:36.069559+06:00"
+      "last_seen": "2027-01-01T03:45:04.730402+06:00"
     },
     "techmeme.com/261231/p6": {
       "title": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)",
@@ -11135,7 +10442,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:15.597409+06:00",
-      "last_seen": "2026-12-31T21:57:58.529145+06:00"
+      "last_seen": "2027-01-01T03:45:27.232641+06:00"
     },
     "techradar.com/pro/anthropic-is-no-longer-run-by-humans-chilling-new-audit-claims-a-shadow-company-of-ai-agents-is-working-within-anthropic-ten-times-larger-than-its-human-workforce-with-its-own-language-and-rules": {
       "title": "'Anthropic is no longer run by humans': Chilling new audit claims a \"shadow company\" of AI agents is working within Anthropic, ten times larger than its human workforce, with its own language and rules",
@@ -11185,7 +10492,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:15.597640+06:00",
-      "last_seen": "2026-12-31T21:57:58.529318+06:00"
+      "last_seen": "2027-01-01T03:45:27.232936+06:00"
     },
     "techradar.com/gaming/nyt-connections-today-answers-hints-31-december-2026": {
       "title": "NYT Connections hints and answers for Thursday, December 31 (game #1299)",
@@ -11201,7 +10508,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:15.597703+06:00",
-      "last_seen": "2026-12-31T21:57:58.529373+06:00"
+      "last_seen": "2027-01-01T03:45:27.233027+06:00"
     },
     "techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-31-december-2026": {
       "title": "NYT Strands hints and answers for Thursday, December 31 (game #1033)",
@@ -11217,7 +10524,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:15.597766+06:00",
-      "last_seen": "2026-12-31T21:57:58.529428+06:00"
+      "last_seen": "2027-01-01T03:45:27.233116+06:00"
     },
     "techradar.com/pro/good-news-open-source-fans-nearly-all-apple-silicon-macs-can-now-run-linux-in-some-form": {
       "title": "Good news open source fans — nearly all Apple Silicon Macs can now run Linux in some form",
@@ -11233,7 +10540,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:15.597828+06:00",
-      "last_seen": "2026-12-31T21:57:58.529485+06:00"
+      "last_seen": "2027-01-01T03:45:27.233207+06:00"
     },
     "techradar.com/home/small-appliances/got-a-shark-cryoglow-led-face-mask-for-christmas-follow-these-5-safety-tips": {
       "title": "Got a Shark CryoGlow LED face mask for Christmas? Follow these 5 safety tips",
@@ -11249,7 +10556,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:15.597889+06:00",
-      "last_seen": "2026-12-31T21:57:58.529550+06:00"
+      "last_seen": "2027-01-01T03:45:27.233295+06:00"
     },
     "zdnet.com/tech/android-phone-one-handed-features-accessibility": {
       "title": "How to use your Android phone one-handed: 6 settings that make it easier",
@@ -11265,7 +10572,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:15.697408+06:00",
-      "last_seen": "2026-12-31T21:57:58.652689+06:00"
+      "last_seen": "2027-01-01T03:45:27.410887+06:00"
     },
     "9to5google.com/2026/12/30/gmail-settings-redesign-android": {
       "title": "Gmail for Android gets big M3 Expressive settings redesign",
@@ -11281,7 +10588,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:15.833004+06:00",
-      "last_seen": "2026-12-31T21:57:58.812052+06:00"
+      "last_seen": "2027-01-01T03:45:27.637930+06:00"
     },
     "wabetainfo.com/whatsapp-rolled-out-usernames-security-and-new-design-in-2026": {
       "title": "WhatsApp rolled out usernames, security, and new design in 2026",
@@ -11297,7 +10604,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:16.512897+06:00",
-      "last_seen": "2026-12-31T21:57:59.595021+06:00"
+      "last_seen": "2027-01-01T03:45:28.515127+06:00"
     },
     "unite.ai/cube-sandbox-1-0-plans-to-preserve-ai-agent-workspaces-between-steps": {
       "title": "Cube Sandbox 1.0 Plans to Preserve AI Agent Workspaces Between Steps",
@@ -11313,7 +10620,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:38.533279+06:00",
-      "last_seen": "2026-12-31T21:58:21.872572+06:00"
+      "last_seen": "2027-01-01T03:45:51.534228+06:00"
     },
     "unite.ai/anthropics-expanded-security-push-may-slow-model-development": {
       "title": "Anthropic’s Expanded Security Push May Slow Model Development",
@@ -11329,7 +10636,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:38.533378+06:00",
-      "last_seen": "2026-12-31T21:58:21.872644+06:00"
+      "last_seen": "2027-01-01T03:45:51.534346+06:00"
     },
     "unite.ai/humanoid-robot-handles-pipac-room-watch-after-clinicians-exit": {
       "title": "Humanoid Robot Handles PIPAC Room Watch After Clinicians Exit",
@@ -11345,7 +10652,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:38.533471+06:00",
-      "last_seen": "2026-12-31T21:58:21.872714+06:00"
+      "last_seen": "2027-01-01T03:45:51.534461+06:00"
     },
     "unite.ai/lg-electronics-plans-ces-debut-for-onspire-ai-vehicle-system": {
       "title": "LG Electronics Plans CES Debut for Onspire AI Vehicle System",
@@ -11361,7 +10668,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:38.533549+06:00",
-      "last_seen": "2026-12-31T21:58:21.872783+06:00"
+      "last_seen": "2027-01-01T03:45:51.534574+06:00"
     },
     "unite.ai/synthesys-review": {
       "title": "Synthesys Review: Its Free Pulse App Stole the Show",
@@ -11377,7 +10684,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:38.533641+06:00",
-      "last_seen": "2026-12-31T21:58:21.872867+06:00"
+      "last_seen": "2027-01-01T03:45:51.534718+06:00"
     },
     "unite.ai/bamboocloud-raises-nearly-rmb-300m-series-d-for-ai-agent-governance": {
       "title": "Bamboocloud Raises Nearly RMB 300M Series D for AI Agent Governance",
@@ -11409,7 +10716,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:39.767070+06:00",
-      "last_seen": "2026-12-31T21:58:23.033591+06:00"
+      "last_seen": "2027-01-01T03:45:52.752852+06:00"
     },
     "siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying": {
       "title": "Trump signs the DEATH BETS Act, outlawing prediction markets on war, terrorism and people dying",
@@ -11425,7 +10732,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:39.767237+06:00",
-      "last_seen": "2026-12-31T21:58:23.033735+06:00"
+      "last_seen": "2027-01-01T03:45:52.753082+06:00"
     },
     "siliconangle.com/2026/12/30/snap-will-pay-350m-make-app-changes-to-settle-child-safety-investigation": {
       "title": "Snap will pay $350M+, make app changes to settle child safety investigation",
@@ -11441,7 +10748,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:39.767386+06:00",
-      "last_seen": "2026-12-31T21:58:23.033864+06:00"
+      "last_seen": "2027-01-01T03:45:52.753301+06:00"
     },
     "siliconangle.com/2026/12/30/russia-reportedly-threatened-to-target-starlink-satellites-over-drone-strikes": {
       "title": "Russia reportedly threatened to target Starlink satellites over drone strikes",
@@ -11474,7 +10781,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:39.767707+06:00",
-      "last_seen": "2026-12-31T21:58:23.034118+06:00"
+      "last_seen": "2027-01-01T03:45:52.753731+06:00"
     },
     "siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries": {
       "title": "US agencies name the cryptographic algorithms most at risk from AI lab discoveries",
@@ -11490,7 +10797,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:39.767846+06:00",
-      "last_seen": "2026-12-31T21:58:23.034241+06:00"
+      "last_seen": "2027-01-01T03:45:52.753988+06:00"
     },
     "siliconangle.com/2026/12/30/ladybird-brings-its-from-scratch-browser-engine-to-windows-in-first-alpha": {
       "title": "Ladybird brings its from-scratch browser engine to Windows in first alpha",
@@ -11506,7 +10813,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T13:40:39.767986+06:00",
-      "last_seen": "2026-12-31T21:58:23.034367+06:00"
+      "last_seen": "2027-01-01T03:45:52.754215+06:00"
     },
     "siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft": {
       "title": "Anthropic reportedly fends off intrusion attempts after Google model theft",
@@ -11539,7 +10846,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:35.565750+06:00",
-      "last_seen": "2026-12-31T21:57:35.565753+06:00"
+      "last_seen": "2027-01-01T03:45:04.167227+06:00"
     },
     "theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": {
       "title": "2026’s biggest power play",
@@ -11555,7 +10862,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:35.565844+06:00",
-      "last_seen": "2026-12-31T21:57:35.565846+06:00"
+      "last_seen": "2027-01-01T03:45:04.167328+06:00"
     },
     "theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas": {
       "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
@@ -11571,7 +10878,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:35.565910+06:00",
-      "last_seen": "2026-12-31T21:57:35.565912+06:00"
+      "last_seen": "2027-01-01T03:45:04.167423+06:00"
     },
     "wired.com/story/6-app-settings-i-changed-for-a-better-new-year": {
       "title": "6 App Settings I Changed for a Better New Year",
@@ -11587,7 +10894,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:35.720507+06:00",
-      "last_seen": "2026-12-31T21:57:35.720510+06:00"
+      "last_seen": "2027-01-01T03:45:04.322334+06:00"
     },
     "wired.com/review/razer-basilisk-v4-pro": {
       "title": "Razer Basilisk V4 Pro Review: Excellent for Work and Play",
@@ -11603,7 +10910,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:35.720597+06:00",
-      "last_seen": "2026-12-31T21:57:35.720598+06:00"
+      "last_seen": "2027-01-01T03:45:04.322461+06:00"
     },
     "wired.com/story/best-air-purifiers": {
       "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
@@ -11619,7 +10926,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:35.720660+06:00",
-      "last_seen": "2026-12-31T21:57:35.720661+06:00"
+      "last_seen": "2027-01-01T03:45:04.322572+06:00"
     },
     "wired.com/review/sennheiser-momentum-true-wireless-5": {
       "title": "Sennheiser Momentum True Wireless 5 Review: Fit and Finish",
@@ -11635,7 +10942,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:35.720717+06:00",
-      "last_seen": "2026-12-31T21:57:35.720718+06:00"
+      "last_seen": "2027-01-01T03:45:04.322673+06:00"
     },
     "wired.com/story/expired-tired-wired-2026-news-quiz": {
       "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
@@ -11651,7 +10958,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:35.720773+06:00",
-      "last_seen": "2026-12-31T21:57:35.720774+06:00"
+      "last_seen": "2027-01-01T03:45:04.322810+06:00"
     },
     "wired.com/story/expired-tired-wired-prediction-markets-perps": {
       "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
@@ -11667,7 +10974,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:35.720828+06:00",
-      "last_seen": "2026-12-31T21:57:35.720829+06:00"
+      "last_seen": "2027-01-01T03:45:04.322927+06:00"
     },
     "wired.com/story/nurse-advice-about-ai-medical-scribes": {
       "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
@@ -11683,7 +10990,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:35.720886+06:00",
-      "last_seen": "2026-12-31T21:57:35.720887+06:00"
+      "last_seen": "2027-01-01T03:45:04.323027+06:00"
     },
     "wired.com/gallery/best-travel-cameras": {
       "title": "10 Best Travel Cameras (2026), Tested and Reviewed",
@@ -11699,7 +11006,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:35.720938+06:00",
-      "last_seen": "2026-12-31T21:57:35.720939+06:00"
+      "last_seen": "2027-01-01T03:45:04.323126+06:00"
     },
     "wired.com/gallery/best-mobile-phone-carrier": {
       "title": "The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More",
@@ -11715,7 +11022,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:35.720992+06:00",
-      "last_seen": "2026-12-31T21:57:35.720993+06:00"
+      "last_seen": "2027-01-01T03:45:04.323215+06:00"
     },
     "wired.com/story/the-qr-code-backlash-is-back": {
       "title": "The QR Code Backlash Is Back",
@@ -11731,7 +11038,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:35.721044+06:00",
-      "last_seen": "2026-12-31T21:57:35.721044+06:00"
+      "last_seen": "2027-01-01T03:45:04.323302+06:00"
     },
     "arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread": {
       "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
@@ -11747,7 +11054,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:35.908050+06:00",
-      "last_seen": "2026-12-31T21:57:35.908052+06:00"
+      "last_seen": "2027-01-01T03:45:04.552052+06:00"
     },
     "arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026": {
       "title": "The best cars Ars Technica drove in 2026",
@@ -11763,7 +11070,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:35.908122+06:00",
-      "last_seen": "2026-12-31T21:57:35.908124+06:00"
+      "last_seen": "2027-01-01T03:45:04.552169+06:00"
     },
     "engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth": {
       "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
@@ -11779,7 +11086,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:36.069189+06:00",
-      "last_seen": "2026-12-31T21:57:36.069192+06:00"
+      "last_seen": "2027-01-01T03:45:04.729818+06:00"
     },
     "engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027": {
       "title": "Every browser has to add this privacy switch in 2027",
@@ -11793,9 +11100,10 @@
       "image": "https://www.engadget.com/img/gallery/every-browser-has-to-add-this-privacy-switch-in-2027/l-intro-1798664697.jpg",
       "discovery": "rss",
       "date_estimated": false,
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2026-12-31T21:57:36.069262+06:00",
-      "last_seen": "2026-12-31T21:57:36.069263+06:00"
+      "last_seen": "2027-01-01T03:45:04.729923+06:00",
+      "posted_at": "2027-01-01T03:55:28.419632+06:00"
     },
     "engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026": {
       "title": "Google picked the wrong year to try premium laptops again",
@@ -11811,7 +11119,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:36.069322+06:00",
-      "last_seen": "2026-12-31T21:57:36.069323+06:00"
+      "last_seen": "2027-01-01T03:45:04.730023+06:00"
     },
     "engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids": {
       "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
@@ -11827,7 +11135,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:36.069380+06:00",
-      "last_seen": "2026-12-31T21:57:36.069381+06:00"
+      "last_seen": "2027-01-01T03:45:04.730124+06:00"
     },
     "engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk": {
       "title": "US lists which cybersecurity standards are most at risk from AI cracking",
@@ -11843,7 +11151,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:36.069437+06:00",
-      "last_seen": "2026-12-31T21:57:36.069438+06:00"
+      "last_seen": "2027-01-01T03:45:04.730219+06:00"
     },
     "technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping": {
       "title": "How Copenhagen charts a path forward for clean shipping",
@@ -11875,7 +11183,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:58.106710+06:00",
-      "last_seen": "2026-12-31T21:57:58.106713+06:00"
+      "last_seen": "2027-01-01T03:45:26.772360+06:00"
     },
     "techmeme.com/261231/p9": {
       "title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal)",
@@ -11891,7 +11199,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:58.106950+06:00",
-      "last_seen": "2026-12-31T21:57:58.106952+06:00"
+      "last_seen": "2027-01-01T03:45:26.772689+06:00"
     },
     "techmeme.com/261231/p8": {
       "title": "37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products (Marcus Mendes/9to5Mac)",
@@ -11907,7 +11215,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:58.107162+06:00",
-      "last_seen": "2026-12-31T21:57:58.107163+06:00"
+      "last_seen": "2027-01-01T03:45:26.773032+06:00"
     },
     "techmeme.com/261231/p7": {
       "title": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more (David Bellamy/@davidrbellamy)",
@@ -11937,9 +11245,10 @@
       "image": "https://cdn.mos.cms.futurecdn.net/7HWgzKM93j9Wp7BAQALfyS-1920-80.png",
       "discovery": "rss",
       "date_estimated": false,
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2026-12-31T21:57:58.528588+06:00",
-      "last_seen": "2026-12-31T21:57:58.528592+06:00"
+      "last_seen": "2027-01-01T03:45:27.231780+06:00",
+      "posted_at": "2027-01-01T03:55:33.275562+06:00"
     },
     "techradar.com/pro/security/princess-cruises-customers-hit-in-phishing-campaign-using-real-reservation-information-and-company-emails-to-steal-credit-card-data": {
       "title": "Princess Cruises customers hit in phishing campaign using real reservation information and company emails to steal credit card data",
@@ -11955,7 +11264,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:58.528669+06:00",
-      "last_seen": "2026-12-31T21:57:58.528670+06:00"
+      "last_seen": "2027-01-01T03:45:27.231882+06:00"
     },
     "techradar.com/science/researchers-have-found-a-way-to-actually-make-ai-smart-glasses-useful-helping-to-fix-facial-paralysis": {
       "title": "Researchers make AI smart glasses that help to fix facial paralysis",
@@ -11971,7 +11280,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:58.528733+06:00",
-      "last_seen": "2026-12-31T21:57:58.528734+06:00"
+      "last_seen": "2027-01-01T03:45:27.231976+06:00"
     },
     "techradar.com/phones/always-getting-interrupted-by-phone-calls-this-new-app-tells-your-friends-and-family-when-youre-actually-free-to-talk": {
       "title": "This new app tells your friends and family when you're free to talk",
@@ -11987,7 +11296,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:58.528794+06:00",
-      "last_seen": "2026-12-31T21:57:58.528796+06:00"
+      "last_seen": "2027-01-01T03:45:27.232069+06:00"
     },
     "techradar.com/phones/google-pixel-phones/certain-google-pixel-phones-are-about-to-lose-a-big-camera-feature-and-youve-only-got-a-month-left-to-use-it-before-its-gone-for-good": {
       "title": "Certain Google Pixel phones are about to lose a big camera feature, and you've only got a month left to use it before it's gone for good",
@@ -12003,7 +11312,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:58.528857+06:00",
-      "last_seen": "2026-12-31T21:57:58.528858+06:00"
+      "last_seen": "2027-01-01T03:45:27.232168+06:00"
     },
     "techradar.com/pro/in-2027-everyone-working-in-ai-will-have-to-do-things-that-will-feel-very-unnatural-microsoft-ai-ceo-mustafa-suleyman-says-its-highly-likely-a-major-rogue-ai-event-could-happen-in-2027": {
       "title": "'In 2027, everyone working in AI will have to do things that will feel very unnatural': Microsoft AI CEO Mustafa Suleyman says it's highly likely a major rogue AI event could happen in 2027",
@@ -12019,7 +11328,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:58.528918+06:00",
-      "last_seen": "2026-12-31T21:57:58.528919+06:00"
+      "last_seen": "2027-01-01T03:45:27.232267+06:00"
     },
     "techradar.com/televisions/blu-ray/4k-blu-ray-player-upstart-krovatar-has-a-new-higher-end-player-to-take-on-panasonic-it-fixes-the-annoyances-of-krovatars-cheaper-model-but-at-what-price": {
       "title": "4K Blu-ray player upstart Krovatar has a new higher-end player to take on Panasonic",
@@ -12035,7 +11344,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:58.528976+06:00",
-      "last_seen": "2026-12-31T21:57:58.528977+06:00"
+      "last_seen": "2027-01-01T03:45:27.232362+06:00"
     },
     "techradar.com/audio/earbuds-airpods/a-long-awaited-new-feature-has-come-to-certain-samsung-galaxy-buds-and-it-may-pay-off-massively-if-you-use-your-earbuds-frequently": {
       "title": "Your Samsung Galaxy Buds Pro just got a big upgrade",
@@ -12051,7 +11360,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:58.529031+06:00",
-      "last_seen": "2026-12-31T21:57:58.529032+06:00"
+      "last_seen": "2027-01-01T03:45:27.232452+06:00"
     },
     "techradar.com/ai-platforms-assistants/i-dont-want-smarter-ai-in-2027-i-want-more-control-over-how-much-of-my-life-it-gets-to-occupy": {
       "title": "Here are 4 things I actually want AI to get right in 2027",
@@ -12067,7 +11376,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:58.529085+06:00",
-      "last_seen": "2026-12-31T21:57:58.529086+06:00"
+      "last_seen": "2027-01-01T03:45:27.232543+06:00"
     },
     "9to5google.com/2026/12/31/the-one-kitchen-upgrade-that-can-help-your-new-years-water-habit-stick": {
       "title": "The one kitchen upgrade that can help your New Year’s water habit stick",
@@ -12083,7 +11392,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:57:58.811905+06:00",
-      "last_seen": "2026-12-31T21:57:58.811908+06:00"
+      "last_seen": "2027-01-01T03:45:27.637686+06:00"
     },
     "unite.ai/metalenz-to-demonstrate-single-camera-depth-and-color-at-ces-2027": {
       "title": "Metalenz to Demonstrate Single-Camera Depth and Color at CES 2027",
@@ -12099,7 +11408,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:58:21.872176+06:00",
-      "last_seen": "2026-12-31T21:58:21.872178+06:00"
+      "last_seen": "2027-01-01T03:45:51.533430+06:00"
     },
     "unite.ai/caredge-reports-buyer-savings-from-ai-led-dealer-negotiations": {
       "title": "CarEdge Reports Buyer Savings From AI-Led Dealer Negotiations",
@@ -12132,7 +11441,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:58:21.872347+06:00",
-      "last_seen": "2026-12-31T21:58:21.872348+06:00"
+      "last_seen": "2027-01-01T03:45:51.533856+06:00"
     },
     "unite.ai/naver-integrates-bird-ai-agent-with-smartplace-store-tools": {
       "title": "NAVER Integrates Bird AI Agent with SmartPlace Store Tools",
@@ -12148,7 +11457,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:58:21.872420+06:00",
-      "last_seen": "2026-12-31T21:58:21.872421+06:00"
+      "last_seen": "2027-01-01T03:45:51.533992+06:00"
     },
     "unite.ai/qwen-audio-4-arrives-with-full-duplex-voice-and-background-tasks": {
       "title": "Qwen-Audio-4 Arrives With Full-Duplex Voice and Background Tasks",
@@ -12262,7 +11571,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:58:23.033399+06:00",
-      "last_seen": "2026-12-31T21:58:23.033401+06:00"
+      "last_seen": "2027-01-01T03:45:52.752594+06:00"
     },
     "androidauthority.com/google-app-and-feature-died-2026-3750460": {
       "title": "Every notable Google app and feature that died in 2026",
@@ -12310,7 +11619,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:58:23.470348+06:00",
-      "last_seen": "2026-12-31T21:58:23.470351+06:00"
+      "last_seen": "2027-01-01T03:45:53.248694+06:00"
     },
     "macrumors.com/2026/12/31/app-to-pair-airplay-speakers-with-stereo": {
       "title": "Mac App Lets You Pair Different AirPlay Speakers for Stereo Sound",
@@ -12326,7 +11635,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:58:23.471303+06:00",
-      "last_seen": "2026-12-31T21:58:23.471305+06:00"
+      "last_seen": "2027-01-01T03:45:53.249858+06:00"
     },
     "macrumors.com/2026/12/31/apple-blocked-app-malware-without-proof": {
       "title": "Apple Blocked an App as Malware Without Proof, Dutch Court Finds",
@@ -12342,7 +11651,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:58:23.471807+06:00",
-      "last_seen": "2026-12-31T21:58:23.471809+06:00"
+      "last_seen": "2027-01-01T03:45:53.250819+06:00"
     },
     "macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31": {
       "title": "Your Office for Mac Updates Could Stop After January 31",
@@ -12358,7 +11667,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:58:23.472058+06:00",
-      "last_seen": "2026-12-31T21:58:23.472059+06:00"
+      "last_seen": "2027-01-01T03:45:53.251222+06:00"
     },
     "macrumors.com/2026/12/31/chatgpt-now-lets-you-build-iphone-apps": {
       "title": "ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac",
@@ -12391,7 +11700,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:58:23.473552+06:00",
-      "last_seen": "2026-12-31T21:58:23.473556+06:00"
+      "last_seen": "2027-01-01T03:45:53.253255+06:00"
     },
     "macrumors.com/2026/12/31/apple-tv-new-local-content-rules": {
       "title": "Apple TV's Second-Largest Market Gets New Local-Content Rules",
@@ -12407,7 +11716,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:58:23.474033+06:00",
-      "last_seen": "2026-12-31T21:58:23.474035+06:00"
+      "last_seen": "2027-01-01T03:45:53.254054+06:00"
     },
     "macrumors.com/2026/12/31/apple-discontinued-products-in-2026": {
       "title": "Apple Discontinued These Products This Year",
@@ -12423,7 +11732,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:58:23.475198+06:00",
-      "last_seen": "2026-12-31T21:58:23.475200+06:00"
+      "last_seen": "2027-01-01T03:45:53.256058+06:00"
     },
     "macrumors.com/2026/12/31/iphone-20-pro-rumored-magsafe-redesign-leaked": {
       "title": "iPhone 20 Pro's Rumored MagSafe Redesign May Have Just Leaked",
@@ -12439,7 +11748,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:58:23.475630+06:00",
-      "last_seen": "2026-12-31T21:58:23.475632+06:00"
+      "last_seen": "2027-01-01T03:45:53.256781+06:00"
     },
     "macrumors.com/2026/12/31/26-ways-apple-broke-with-the-past-in-2026": {
       "title": "26 Ways Apple Broke With the Past in 2026",
@@ -12455,7 +11764,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:58:23.478017+06:00",
-      "last_seen": "2026-12-31T21:58:23.478019+06:00"
+      "last_seen": "2027-01-01T03:45:53.261480+06:00"
     },
     "macrumors.com/2026/12/31/look-back-at-apple-2026": {
       "title": "Look Back at Apple's 2026 With The MacRumors Show",
@@ -12471,113 +11780,734 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:58:23.478325+06:00",
-      "last_seen": "2026-12-31T21:58:23.478326+06:00"
+      "last_seen": "2027-01-01T03:45:53.261943+06:00"
+    },
+    "techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange": {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "canonical": "techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "published_dt": "2027-01-01T01:27:58+06:00",
+      "published_date": "2027-01-01T01:27:58+06:00",
+      "source": "TechCrunch",
+      "region": "Tech",
+      "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:03.985966+06:00",
+      "last_seen": "2027-01-01T03:45:03.985973+06:00"
+    },
+    "techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it": {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "canonical": "techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "published_dt": "2027-01-01T00:30:00+06:00",
+      "published_date": "2027-01-01T00:30:00+06:00",
+      "source": "TechCrunch",
+      "region": "Tech",
+      "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:03.986129+06:00",
+      "last_seen": "2027-01-01T03:45:03.986133+06:00"
+    },
+    "techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction": {
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+      "canonical": "techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction",
+      "published_dt": "2027-01-01T00:13:23+06:00",
+      "published_date": "2027-01-01T00:13:23+06:00",
+      "source": "TechCrunch",
+      "region": "Tech",
+      "excerpt": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:03.986242+06:00",
+      "last_seen": "2027-01-01T03:45:03.986245+06:00"
+    },
+    "techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster": {
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "canonical": "techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster",
+      "published_dt": "2026-12-31T22:10:00+06:00",
+      "published_date": "2026-12-31T22:10:00+06:00",
+      "source": "TechCrunch",
+      "region": "Tech",
+      "excerpt": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:03.986340+06:00",
+      "last_seen": "2027-01-01T03:45:03.986342+06:00"
+    },
+    "techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are": {
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "canonical": "techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are",
+      "published_dt": "2026-12-31T22:00:00+06:00",
+      "published_date": "2026-12-31T22:00:00+06:00",
+      "source": "TechCrunch",
+      "region": "Tech",
+      "excerpt": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:03.986441+06:00",
+      "last_seen": "2027-01-01T03:45:03.986444+06:00"
+    },
+    "theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year": {
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "canonical": "theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "published_dt": "2027-01-01T01:24:54+06:00",
+      "published_date": "2027-01-01T01:24:54+06:00",
+      "source": "The Verge",
+      "region": "Tech",
+      "excerpt": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:04.167105+06:00",
+      "last_seen": "2027-01-01T03:45:04.167111+06:00"
+    },
+    "engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop": {
+      "title": "Are Googlebooks powerful enough to replace your daily laptop?",
+      "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
+      "canonical": "engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop",
+      "published_dt": "2027-01-01T03:00:00+06:00",
+      "published_date": "2027-01-01T03:00:00+06:00",
+      "source": "Engadget",
+      "region": "Tech",
+      "excerpt": "Googlebooks launched with much fanfare in late 2026, but are these Android-based laptops really ready to replace your Windows laptop or MacBook?",
+      "image": "https://www.engadget.com/img/gallery/are-googlebooks-powerful-enough-to-replace-your-daily-laptop/l-intro-1798184470.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:04.729554+06:00",
+      "last_seen": "2027-01-01T03:45:04.729561+06:00"
+    },
+    "engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use": {
+      "title": "5 free diagnostic apps any PC owner can use",
+      "url": "https://www.engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use/",
+      "canonical": "engadget.com/2356541/free-diagnostic-apps-pc-owners-can-use",
+      "published_dt": "2026-12-31T23:45:00+06:00",
+      "published_date": "2026-12-31T23:45:00+06:00",
+      "source": "Engadget",
+      "region": "Tech",
+      "excerpt": "Our PCs don't provide much information about what's going on behind the scenes, which is why diagnostic apps are so useful - especially when they're free.",
+      "image": "https://www.engadget.com/img/gallery/5-free-diagnostic-apps-any-pc-owner-can-use/l-intro-1798190642.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:04.729686+06:00",
+      "last_seen": "2027-01-01T03:45:04.729689+06:00"
+    },
+    "techmeme.com/261231/p22": {
+      "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+      "url": "https://www.techmeme.com/261231/p22#a261231p22",
+      "canonical": "techmeme.com/261231/p22",
+      "published_dt": "2027-01-01T03:40:01+06:00",
+      "published_date": "2027-01-01T03:40:01+06:00",
+      "source": "Techmeme",
+      "region": "Tech",
+      "excerpt": "Artificial Analysis : Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon —  Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:26.768162+06:00",
+      "last_seen": "2027-01-01T03:45:26.768169+06:00"
+    },
+    "techmeme.com/261231/p21": {
+      "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
+      "url": "https://www.techmeme.com/261231/p21#a261231p21",
+      "canonical": "techmeme.com/261231/p21",
+      "published_dt": "2027-01-01T03:20:01+06:00",
+      "published_date": "2027-01-01T03:20:01+06:00",
+      "source": "Techmeme",
+      "region": "Tech",
+      "excerpt": "Zac Hall / 9to5Mac : Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta —  SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers.  The company says its new AI model delivers the first reply in Grok Bot about 60% faster.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:26.768549+06:00",
+      "last_seen": "2027-01-01T03:45:26.768552+06:00"
+    },
+    "techmeme.com/261231/p20": {
+      "title": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)",
+      "url": "https://www.techmeme.com/261231/p20#a261231p20",
+      "canonical": "techmeme.com/261231/p20",
+      "published_dt": "2027-01-01T03:02:43+06:00",
+      "published_date": "2027-01-01T03:02:43+06:00",
+      "source": "Techmeme",
+      "region": "Tech",
+      "excerpt": "SpaceX Super Intelligence : SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks —  We're launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:26.768921+06:00",
+      "last_seen": "2027-01-01T03:45:26.768925+06:00"
+    },
+    "techmeme.com/261231/p19": {
+      "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
+      "url": "https://www.techmeme.com/261231/p19#a261231p19",
+      "canonical": "techmeme.com/261231/p19",
+      "published_dt": "2027-01-01T02:10:01+06:00",
+      "published_date": "2027-01-01T02:10:01+06:00",
+      "source": "Techmeme",
+      "region": "Tech",
+      "excerpt": "Summer Maxwell / Bloomberg : The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November —  The US Federal Communications Commission issued its second approval for an orbital data center network, authorizing a plan …",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:26.769272+06:00",
+      "last_seen": "2027-01-01T03:45:26.769275+06:00"
+    },
+    "techmeme.com/261231/p18": {
+      "title": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future (Jyoti Mann/The Information)",
+      "url": "https://www.techmeme.com/261231/p18#a261231p18",
+      "canonical": "techmeme.com/261231/p18",
+      "published_dt": "2027-01-01T01:45:01+06:00",
+      "published_date": "2027-01-01T01:45:01+06:00",
+      "source": "Techmeme",
+      "region": "Tech",
+      "excerpt": "Jyoti Mann / The Information : Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are “stupid or replaceable” and he will be “more thoughtful” in the future —  Meta Platforms' Chief AI Officer Alexandr Wang told employees that he doesn't believe humans are …",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:26.769593+06:00",
+      "last_seen": "2027-01-01T03:45:26.769597+06:00"
+    },
+    "techmeme.com/261231/p17": {
+      "title": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261231/p17#a261231p17",
+      "canonical": "techmeme.com/261231/p17",
+      "published_dt": "2027-01-01T01:35:01+06:00",
+      "published_date": "2027-01-01T01:35:01+06:00",
+      "source": "Techmeme",
+      "region": "Tech",
+      "excerpt": "Andrew Tangel / Wall Street Journal : The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September —  Agreement allows U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:26.769939+06:00",
+      "last_seen": "2027-01-01T03:45:26.769942+06:00"
+    },
+    "techmeme.com/261231/p16": {
+      "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
+      "url": "https://www.techmeme.com/261231/p16#a261231p16",
+      "canonical": "techmeme.com/261231/p16",
+      "published_dt": "2027-01-01T01:15:03+06:00",
+      "published_date": "2027-01-01T01:15:03+06:00",
+      "source": "Techmeme",
+      "region": "Tech",
+      "excerpt": "Tibo / @thsottiaux : OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature —  On https://github.com/... First, if you have training turned off in Codex, we don't use your data to train our models.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:26.770240+06:00",
+      "last_seen": "2027-01-01T03:45:26.770243+06:00"
+    },
+    "techmeme.com/261231/p15": {
+      "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
+      "url": "https://www.techmeme.com/261231/p15#a261231p15",
+      "canonical": "techmeme.com/261231/p15",
+      "published_dt": "2027-01-01T01:10:01+06:00",
+      "published_date": "2027-01-01T01:10:01+06:00",
+      "source": "Techmeme",
+      "region": "Tech",
+      "excerpt": "Clark Holton / Mooth : Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics —  Copy as Markdown  —  Picture a careful developer working inside a proprietary Git repository.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:26.770575+06:00",
+      "last_seen": "2027-01-01T03:45:26.770578+06:00"
+    },
+    "techmeme.com/261231/p14": {
+      "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
+      "url": "https://www.techmeme.com/261231/p14#a261231p14",
+      "canonical": "techmeme.com/261231/p14",
+      "published_dt": "2027-01-01T00:54:34+06:00",
+      "published_date": "2027-01-01T00:54:34+06:00",
+      "source": "Techmeme",
+      "region": "Tech",
+      "excerpt": "River AI : xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window —  Open-Weight Pretraining Beyond Frontier Efficiency  —  Today we are releasing River-1-Base, a 2.66-trillion-parameter open …",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:26.770921+06:00",
+      "last_seen": "2027-01-01T03:45:26.770925+06:00"
+    },
+    "techmeme.com/261231/p13": {
+      "title": "In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys (Stephanie Palazzolo/The Information)",
+      "url": "https://www.techmeme.com/261231/p13#a261231p13",
+      "canonical": "techmeme.com/261231/p13",
+      "published_dt": "2026-12-31T23:55:00+06:00",
+      "published_date": "2026-12-31T23:55:00+06:00",
+      "source": "Techmeme",
+      "region": "Tech",
+      "excerpt": "Stephanie Palazzolo / The Information : In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys —  An unauthorized party gained access to a Datadog system earlier this week and was able to obtain sensitive information …",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:26.771205+06:00",
+      "last_seen": "2027-01-01T03:45:26.771208+06:00"
+    },
+    "techmeme.com/261231/p12": {
+      "title": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)",
+      "url": "https://www.techmeme.com/261231/p12#a261231p12",
+      "canonical": "techmeme.com/261231/p12",
+      "published_dt": "2026-12-31T23:35:02+06:00",
+      "published_date": "2026-12-31T23:35:02+06:00",
+      "source": "Techmeme",
+      "region": "Tech",
+      "excerpt": "Justin Drake / @drakefjustin : Ethereum researcher Justin Drake urges users to “safely” exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI —  Disclaimer: this is a personal take, not an EF one. I am posting it because I feel doing so is the responsible and moral thing to do. The evidence boils down to “trust me bro”. No Lean 4, no zk proof, no PDF. Just my word and reputation. I strongly urge users of Tornado Cash, R...",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:26.771495+06:00",
+      "last_seen": "2027-01-01T03:45:26.771499+06:00"
+    },
+    "techmeme.com/261231/p11": {
+      "title": "France's Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg)",
+      "url": "https://www.techmeme.com/261231/p11#a261231p11",
+      "canonical": "techmeme.com/261231/p11",
+      "published_dt": "2026-12-31T22:25:03+06:00",
+      "published_date": "2026-12-31T22:25:03+06:00",
+      "source": "Techmeme",
+      "region": "Tech",
+      "excerpt": "William Horobin / Bloomberg : France's Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services —  France's Interior Ministry suspended services on the website of the agency that manages identification documents on Thursday …",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:26.772031+06:00",
+      "last_seen": "2027-01-01T03:45:26.772035+06:00"
+    },
+    "techradar.com/pro/a-malicious-web-page-can-spy-on-your-gpu-to-see-what-youtube-music-video-your-browser-is-playing-and-what-other-websites-youre-visiting-too": {
+      "title": "A malicious web page can spy on your GPU to see what YouTube music video your browser is playing — and what other websites you're visiting too",
+      "url": "https://www.techradar.com/pro/a-malicious-web-page-can-spy-on-your-gpu-to-see-what-youtube-music-video-your-browser-is-playing-and-what-other-websites-youre-visiting-too",
+      "canonical": "techradar.com/pro/a-malicious-web-page-can-spy-on-your-gpu-to-see-what-youtube-music-video-your-browser-is-playing-and-what-other-websites-youre-visiting-too",
+      "published_dt": "2027-01-01T03:05:00+06:00",
+      "published_date": "2027-01-01T03:05:00+06:00",
+      "source": "TechRadar",
+      "region": "Tech",
+      "excerpt": "A new browser-based spying technique identifies online activity through GPU processing times, achieving 94% accuracy for YouTube videos during testing.",
+      "image": "https://cdn.mos.cms.futurecdn.net/gqcnvTaWX8TaWF4LSNsEMj-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2027-01-01T03:45:27.230900+06:00",
+      "last_seen": "2027-01-01T03:45:27.230908+06:00",
+      "posted_at": "2027-01-01T03:55:38.146090+06:00"
+    },
+    "techradar.com/pro/the-goalposts-have-been-moved-spacex-calls-for-major-broadband-program-to-be-scrapped-and-that-starlink-will-help-save-taxpayer-money-for-years-to-come": {
+      "title": "'The goalposts have been moved': SpaceX calls for major broadband program to be scrapped, and that Starlink will help save taxpayer money for years to come",
+      "url": "https://www.techradar.com/pro/the-goalposts-have-been-moved-spacex-calls-for-major-broadband-program-to-be-scrapped-and-that-starlink-will-help-save-taxpayer-money-for-years-to-come",
+      "canonical": "techradar.com/pro/the-goalposts-have-been-moved-spacex-calls-for-major-broadband-program-to-be-scrapped-and-that-starlink-will-help-save-taxpayer-money-for-years-to-come",
+      "published_dt": "2027-01-01T02:05:00+06:00",
+      "published_date": "2027-01-01T02:05:00+06:00",
+      "source": "TechRadar",
+      "region": "Tech",
+      "excerpt": "SpaceX wants the government to cancel its $42.5 billion broadband program, arguing Starlink can connect households without federal financial assistance.",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZgkEKnMRELMDRFFP5URrQ9-1920-80.png",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:27.231042+06:00",
+      "last_seen": "2027-01-01T03:45:27.231045+06:00"
+    },
+    "techradar.com/entertainment/tennis/united-cup-2027-free-team-tennis-tournament": {
+      "title": "How to watch United Cup 2027 for FREE: Live Streams & TV Channels for Team Tennis Tournament, Schedule, Preview",
+      "url": "https://www.techradar.com/entertainment/tennis/united-cup-2027-free-team-tennis-tournament",
+      "canonical": "techradar.com/entertainment/tennis/united-cup-2027-free-team-tennis-tournament",
+      "published_dt": "2027-01-01T02:00:00+06:00",
+      "published_date": "2027-01-01T02:00:00+06:00",
+      "source": "TechRadar",
+      "region": "Tech",
+      "excerpt": "Watch streams from the United Cup 2027, including FREE options, as the mixed team tournament starts the year – tennis TV channels, broadcasters and streams.",
+      "image": "https://cdn.mos.cms.futurecdn.net/GazhiCohuqJdVtXJZKtLhR-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:27.231158+06:00",
+      "last_seen": "2027-01-01T03:45:27.231160+06:00"
+    },
+    "techradar.com/pro/nice-work-if-you-can-get-it-samsung-semiconductor-employees-receive-a-100-bonus-on-their-base-salary-for-the-second-half-year-in-a-row": {
+      "title": "Nice work if you can get it — Samsung semiconductor employees receive a 100% bonus on their base salary for the second half-year in a row",
+      "url": "https://www.techradar.com/pro/nice-work-if-you-can-get-it-samsung-semiconductor-employees-receive-a-100-bonus-on-their-base-salary-for-the-second-half-year-in-a-row",
+      "canonical": "techradar.com/pro/nice-work-if-you-can-get-it-samsung-semiconductor-employees-receive-a-100-bonus-on-their-base-salary-for-the-second-half-year-in-a-row",
+      "published_dt": "2027-01-01T01:20:00+06:00",
+      "published_date": "2027-01-01T01:20:00+06:00",
+      "source": "TechRadar",
+      "region": "Tech",
+      "excerpt": "Samsung's semiconductor employees are receiving substantial bonuses from AI-driven profits, while smaller payouts elsewhere fuel dissatisfaction and workplace disagreements across divisions.",
+      "image": "https://cdn.mos.cms.futurecdn.net/9fhTGWBUia58Vmnd4GGXZB-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:27.231266+06:00",
+      "last_seen": "2027-01-01T03:45:27.231268+06:00"
+    },
+    "techradar.com/entertainment/american-football/how-to-watch-las-vegas-bowl-2026-usc-vs-ole-miss-free": {
+      "title": "Watch USC vs Ole Miss: Stream Las Vegas Bowl 2026 for FREE",
+      "url": "https://www.techradar.com/entertainment/american-football/how-to-watch-las-vegas-bowl-2026-usc-vs-ole-miss-free",
+      "canonical": "techradar.com/entertainment/american-football/how-to-watch-las-vegas-bowl-2026-usc-vs-ole-miss-free",
+      "published_dt": "2026-12-31T23:45:00+06:00",
+      "published_date": "2026-12-31T23:45:00+06:00",
+      "source": "TechRadar",
+      "region": "Tech",
+      "excerpt": "All the ways to watch Las Vegas Bowl 2026 for free online from anywhere, as USC Trojans face Ole Miss Rebels at Allegiant Stadium.",
+      "image": "https://cdn.mos.cms.futurecdn.net/9qDeh6iZp7jV2LUij7QYeU-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:27.231366+06:00",
+      "last_seen": "2027-01-01T03:45:27.231369+06:00"
+    },
+    "techradar.com/pro/security/its-worth-getting-those-sites-moved-or-covered-now-experts-warn-over-30-000-top-websites-could-soon-be-running-unsupported-php": {
+      "title": "'It's worth getting those sites moved or covered now': Experts warn over 30,000 top websites could soon be running unsupported PHP",
+      "url": "https://www.techradar.com/pro/security/its-worth-getting-those-sites-moved-or-covered-now-experts-warn-over-30-000-top-websites-could-soon-be-running-unsupported-php",
+      "canonical": "techradar.com/pro/security/its-worth-getting-those-sites-moved-or-covered-now-experts-warn-over-30-000-top-websites-could-soon-be-running-unsupported-php",
+      "published_dt": "2026-12-31T23:05:00+06:00",
+      "published_date": "2026-12-31T23:05:00+06:00",
+      "source": "TechRadar",
+      "region": "Tech",
+      "excerpt": "PHP 8.2 has officially reached end of life, meaning tens of thousands of websites are now exposed to whatever flaws are found tomorrow.",
+      "image": "https://cdn.mos.cms.futurecdn.net/B73DML5s9XT2asace74Gnd-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:27.231470+06:00",
+      "last_seen": "2027-01-01T03:45:27.231473+06:00"
+    },
+    "techradar.com/pro/microsoft-wants-to-take-security-software-out-of-the-windows-kernel-but-will-that-just-raise-a-whole-new-world-of-problems": {
+      "title": "Microsoft wants to take security software out of the Windows Kernel, but will that just raise a whole new world of problems?",
+      "url": "https://www.techradar.com/pro/microsoft-wants-to-take-security-software-out-of-the-windows-kernel-but-will-that-just-raise-a-whole-new-world-of-problems",
+      "canonical": "techradar.com/pro/microsoft-wants-to-take-security-software-out-of-the-windows-kernel-but-will-that-just-raise-a-whole-new-world-of-problems",
+      "published_dt": "2026-12-31T22:05:00+06:00",
+      "published_date": "2026-12-31T22:05:00+06:00",
+      "source": "TechRadar",
+      "region": "Tech",
+      "excerpt": "Microsoft is moving security software away from the Windows kernel while strengthening driver protections, potentially creating compatibility challenges for older hardware and applications.",
+      "image": "https://cdn.mos.cms.futurecdn.net/2K2JxErMbsFktAPB2aKWwn-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:27.231571+06:00",
+      "last_seen": "2027-01-01T03:45:27.231574+06:00"
+    },
+    "techradar.com/pro/security/apache-software-foundation-reveals-data-breach-says-attackers-gained-access-to-internal-systems-and-backups": {
+      "title": "Apache Software Foundation reveals data breach, says attackers gained access to internal systems and backups",
+      "url": "https://www.techradar.com/pro/security/apache-software-foundation-reveals-data-breach-says-attackers-gained-access-to-internal-systems-and-backups",
+      "canonical": "techradar.com/pro/security/apache-software-foundation-reveals-data-breach-says-attackers-gained-access-to-internal-systems-and-backups",
+      "published_dt": "2026-12-31T22:05:00+06:00",
+      "published_date": "2026-12-31T22:05:00+06:00",
+      "source": "TechRadar",
+      "region": "Tech",
+      "excerpt": "The vulnerability used in the attack was fixed, but Apache tells users to be on guard anyways.",
+      "image": "https://cdn.mos.cms.futurecdn.net/37uyEphcLreEFNUVCQzurn-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:27.231670+06:00",
+      "last_seen": "2027-01-01T03:45:27.231672+06:00"
+    },
+    "zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect": {
+      "title": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
+      "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
+      "canonical": "zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect",
+      "published_dt": "2027-01-01T00:05:08+06:00",
+      "published_date": "2027-01-01T00:05:08+06:00",
+      "source": "ZDNET",
+      "region": "Tech",
+      "excerpt": "The RAISE Act is similar to California’s SB 53 law, though it shortens incident report times and raises the fine ceiling considerably. It also comes with an AI testing center.",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2296404467.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:27.410737+06:00",
+      "last_seen": "2027-01-01T03:45:27.410743+06:00"
+    },
+    "9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027": {
+      "title": "Honor confirms its wide foldable will debut at MWC 2027",
+      "url": "https://9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027/",
+      "canonical": "9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027",
+      "published_dt": "2027-01-01T01:09:24+06:00",
+      "published_date": "2027-01-01T01:09:24+06:00",
+      "source": "9to5Google",
+      "region": "Tech",
+      "excerpt": "Honor’s first wide foldable is expected to be called the Magic V7, replacing the taller form factor the series has been known for. more…",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:27.637389+06:00",
+      "last_seen": "2027-01-01T03:45:27.637395+06:00"
+    },
+    "unite.ai/spacex-super-intelligence-debuts-grok-5-beta-with-50-api-discount": {
+      "title": "SpaceX Super Intelligence Debuts Grok 5 Beta With 50% API Discount",
+      "url": "https://www.unite.ai/spacex-super-intelligence-debuts-grok-5-beta-with-50-api-discount/",
+      "canonical": "unite.ai/spacex-super-intelligence-debuts-grok-5-beta-with-50-api-discount",
+      "published_dt": "2027-01-01T03:22:05+06:00",
+      "published_date": "2027-01-01T03:22:05+06:00",
+      "source": "Unite.AI",
+      "region": "Tech",
+      "excerpt": "SpaceX Super Intelligence launched Grok 5 in beta on December 31, 2026, for coding, engineering and knowledge work. Developers can apply for beta access and try the model in Grok Build, enterprise customers can go through their account teams, and API pricing is 50% off with substantially higher usage limits during the beta. The company says Grok 5 outperforms every publicly available model on its real-world SpaceX and Tesla engineering benchmarks. That is an engineering-specific claim: the…",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/spacex-super-intelligence-launches-grok-5-beta-for-engineering-work.webp",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2027-01-01T03:45:51.532589+06:00",
+      "last_seen": "2027-01-01T03:45:51.532595+06:00",
+      "posted_at": "2027-01-01T03:55:18.106791+06:00"
+    },
+    "unite.ai/fcc-space-bureau-authorizes-starclouds-orbital-data-center": {
+      "title": "FCC Space Bureau Authorizes Starcloud’s Orbital Data Center",
+      "url": "https://www.unite.ai/fcc-space-bureau-authorizes-starclouds-orbital-data-center/",
+      "canonical": "unite.ai/fcc-space-bureau-authorizes-starclouds-orbital-data-center",
+      "published_dt": "2027-01-01T02:22:01+06:00",
+      "published_date": "2027-01-01T02:22:01+06:00",
+      "source": "Unite.AI",
+      "region": "Tech",
+      "excerpt": "The FCC’s Space Bureau has conditionally authorized Starcloud to deploy and operate up to 88,000 satellites in low-Earth orbit as a distributed data center. The authorization covers a planned system rather than computing capacity already in service: Starcloud has until December 30, 2033 to place its first authorized satellite into operation. The December 31, 2026 order permits a constellation spanning five orbital shells at altitudes from 600 to 850 kilometers. The FCC described the grant as…",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/fcc-space-bureau-authorizes-starclouds-orbital-data-center.webp",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:51.532754+06:00",
+      "last_seen": "2027-01-01T03:45:51.532774+06:00"
+    },
+    "unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads": {
+      "title": "OpenAI Disables Codex Analytics Feature After Git Diff Uploads",
+      "url": "https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/",
+      "canonical": "unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads",
+      "published_dt": "2027-01-01T01:29:05+06:00",
+      "published_date": "2027-01-01T01:29:05+06:00",
+      "source": "Unite.AI",
+      "region": "Tech",
+      "excerpt": "OpenAI disabled a Codex desktop analytics feature on December 31, 2026 after researchers showed that the app sent local Git changes to its servers even when analytics was turned off. The events could contain uncommitted code and untracked files, including material created outside ChatGPT; OpenAI also deployed a server-side change to discard them. Tibo, whose profile identifies him as working on Codex and ChatGPT at OpenAI, said a bug introduced in June caused the behavior. The Git-diff code…",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/openai-disables-codex-analytics-feature-after-git-diff-uploads.webp",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:51.532919+06:00",
+      "last_seen": "2027-01-01T03:45:51.532921+06:00"
+    },
+    "unite.ai/river-ai-says-four-person-team-built-river-1-base-in-roughly-60-days": {
+      "title": "River AI Says Four-Person Team Built River-1-Base in Roughly 60 Days",
+      "url": "https://www.unite.ai/river-ai-says-four-person-team-built-river-1-base-in-roughly-60-days/",
+      "canonical": "unite.ai/river-ai-says-four-person-team-built-river-1-base-in-roughly-60-days",
+      "published_dt": "2027-01-01T01:18:04+06:00",
+      "published_date": "2027-01-01T01:18:04+06:00",
+      "source": "Unite.AI",
+      "region": "Tech",
+      "excerpt": "River AI released River-1-Base on December 31, 2026, giving researchers and companies access to a 2.66-trillion-parameter open-weight model with 52.8 billion parameters active per token and a native 1M-token context window. It is a pretrained base checkpoint for further specialization, rather than an instruction-tuned chat model. The weights are available through the official Hugging Face model card, which directs users toward raw document and code-completion prompts. The River Open Model…",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/river-ai-releases-open-weight-river-1-base-with-1m-token-context.webp",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2027-01-01T03:45:51.533053+06:00",
+      "last_seen": "2027-01-01T03:45:51.533056+06:00",
+      "posted_at": "2027-01-01T03:55:12.620909+06:00"
+    },
+    "unite.ai/justin-drake-urges-withdrawals-from-bn254-pools-citing-ai-risk": {
+      "title": "Justin Drake Urges Withdrawals From BN254 Pools Citing AI Risk",
+      "url": "https://www.unite.ai/justin-drake-urges-withdrawals-from-bn254-pools-citing-ai-risk/",
+      "canonical": "unite.ai/justin-drake-urges-withdrawals-from-bn254-pools-citing-ai-risk",
+      "published_dt": "2027-01-01T00:03:04+06:00",
+      "published_date": "2027-01-01T00:03:04+06:00",
+      "source": "Unite.AI",
+      "region": "Tech",
+      "excerpt": "Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds “as soon as safely possible,” saying advances in AI could compromise BN254, the cryptographic curve on which those protocols rely. His December 31, 2026 warning also told users not to panic, rush withdrawals or fall for scams. Drake explicitly supplied no public proof with the alert: no Lean 4 formalization, zero-knowledge proof or supporting document, only his word and reputation. He said the position…",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/justin-drake-urges-withdrawals-from-bn254-pools-citing-ai-risk.webp",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:51.533181+06:00",
+      "last_seen": "2027-01-01T03:45:51.533184+06:00"
+    },
+    "unite.ai/south-korea-plans-physical-ai-push-and-frontier-ai-development": {
+      "title": "South Korea Plans Physical AI Push and Frontier AI Development",
+      "url": "https://www.unite.ai/south-korea-plans-physical-ai-push-and-frontier-ai-development/",
+      "canonical": "unite.ai/south-korea-plans-physical-ai-push-and-frontier-ai-development",
+      "published_dt": "2026-12-31T22:50:02+06:00",
+      "published_date": "2026-12-31T22:50:02+06:00",
+      "source": "Unite.AI",
+      "region": "Tech",
+      "excerpt": "South Korea plans to localize core physical AI technologies and expand demonstrations at industrial sites in 2027, with Deputy Prime Minister and Science and ICT Minister Bae Kyung-hoon setting a goal of making the country a world leader in the field. In a New Year’s address dated January 1, 2027, Bae also said the ministry would begin developing frontier AI intended to compete with leading global models. Those are targets for 2027, not announcements of finished systems. Infrastructure…",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/south-korea-plans-physical-ai-push-and-frontier-ai-development.webp",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:51.533308+06:00",
+      "last_seen": "2027-01-01T03:45:51.533310+06:00"
+    },
+    "siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches": {
+      "title": "Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches",
+      "url": "https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches/",
+      "canonical": "siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches",
+      "published_dt": "2027-01-01T03:09:19+06:00",
+      "published_date": "2027-01-01T03:09:19+06:00",
+      "source": "SiliconANGLE",
+      "region": "Tech",
+      "excerpt": "Anthropic PBC will step up its cybersecurity efforts next year to fend off attempts to steal its artificial intelligence models’ code. “Anthropic is making security its top priority in the new year,” Chief Executive Officer Dario Amodei wrote in a late Wednesday X post.  About a day earlier, Google disclosed that hackers had stolen the […] The post Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches appeared first on SiliconANGLE .",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Anthropic1.png",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:52.752089+06:00",
+      "last_seen": "2027-01-01T03:45:52.752096+06:00"
+    },
+    "siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai": {
+      "title": "Sovereign AI faces a real-world test as enterprises confront gaps in control",
+      "url": "https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/",
+      "canonical": "siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai",
+      "published_dt": "2027-01-01T01:33:27+06:00",
+      "published_date": "2027-01-01T01:33:27+06:00",
+      "source": "SiliconANGLE",
+      "region": "Tech",
+      "excerpt": "Sovereign AI strategies can meet every data residency requirement and still leave an enterprise vulnerable to a model provider cutting off access, a software vendor withholding updates or autonomous agents running up an unexpected bill. The gap between perceived and demonstrated control is already evident in theCUBE Research’s qualitative interviews with enterprise buyers. Seven of […] The post Sovereign AI faces a real-world test as enterprises confront gaps in control appeared first on SiliconANGLE .",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/HPE-AnalystANGLE-Dave-Vellante-and-Amit-Eyat-Govrin-HPE-Sovereign-AI-series-2026.png",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:52.752358+06:00",
+      "last_seen": "2027-01-01T03:45:52.752362+06:00"
+    },
+    "macrumors.com/guide/2027-apple-wishlist": {
+      "title": "What's on Your Apple Wish List for 2027?",
+      "url": "https://www.macrumors.com/guide/2027-apple-wishlist/",
+      "canonical": "macrumors.com/guide/2027-apple-wishlist",
+      "published_dt": "2027-01-01T00:57:10+06:00",
+      "published_date": "2027-01-01T00:57:10+06:00",
+      "source": "MacRumors",
+      "region": "Tech",
+      "excerpt": "From what we've heard so far, 2027 is going to be an interesting year for Apple. The iPhone will celebrate its 20th anniversary, and as with the 10th anniversary, Apple will mark the occasion with a redesign. Rumors suggest the \"iPhone 20 Pro\" will have glass that curves down around all four edges, for a nearly bezel-free look. It will be sold alongside the foldable iPhone Duo 2, and possibly more affordable \"iPhone 19 Pro\" models with a flat display. We're also expecting the first Apple glasses, complete with cameras and Siri AI integration, and a new version of the HomeView with a larger display, a companion-like personality, and a robotic arm. While we know what's likely to launch based on rumors and Apple's historical launch cycles, we want to hear from MacRumors readers. What do you want to see Apple release this year? Are you hoping for agentic ‌Siri‌ AI? Face ID for the ‌iPhone Duo‌? More smart home products? What do you hope the new Apple Watch will look like? What do you want to see in iOS 28 and macOS 28? Let us know your thoughts in the comments, and check out our What to Expect guide to get caught up on the current rumors. We'll hear plenty more about Apple's 2027 product plans in the coming months, and we'll have the in-depth coverage you expect at MacRumors.com. If you want to discuss Apple's product plans, the MacRumors forums are the best place to find like-minded people in the Apple community to chat with, plus the forums are a great place to get help on current Apple products and software. MacRumors continues to be the number one source for Apple news, rumors, and advice because of our readers and the support of the MacRumors community, so thank you for being here! MacRumors celebrated its 26th anniversary in 2026, which is a special feat at a time when so many media sites are struggling. We're looking forward to another year of rumors and product launches in 2027. Happy New Year! This article, \" What's on Your Apple Wish List for 2027? \" first app",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:53.242488+06:00",
+      "last_seen": "2027-01-01T03:45:53.242496+06:00"
+    },
+    "macrumors.com/2026/12/31/how-to-schedule-new-years-messages-for-midnight-on-your-iphone": {
+      "title": "How to Schedule New Year's Messages for Midnight on Your iPhone",
+      "url": "https://www.macrumors.com/2026/12/31/how-to-schedule-new-years-messages-for-midnight-on-your-iphone/",
+      "canonical": "macrumors.com/2026/12/31/how-to-schedule-new-years-messages-for-midnight-on-your-iphone",
+      "published_dt": "2027-01-01T00:00:12+06:00",
+      "published_date": "2027-01-01T00:00:12+06:00",
+      "source": "MacRumors",
+      "region": "Tech",
+      "excerpt": "You can write your New Year's messages now and have your iPhone send them at midnight. Here's how to do it. Apple introduced Send Later with iOS 18. The feature requires iMessage, and recipients won't see that you scheduled your greeting in advance. Open Messages and start a new conversation or select an existing one. Tap the plus button next to the text field, then tap \"Send Later.\" Tap the time above the text field and select January 1, 2027, at 12:00 a.m. Type your greeting and tap the blue send arrow. If you're sending greetings to friends and family in other time zones, adjust the time for each conversation. For example, if you're in New York, schedule your message for 7 p.m. on December 31 to wish someone in London a happy New Year as the clock strikes midnight there. Your message will appear in a bubble with a dashed border until it's sent. To change the time , tap \"Edit\" above the message, then \"Edit Time.\" To cancel it, touch and hold the bubble and tap \"Delete.\" You'll need an internet connection to make either change since the scheduled message is stored on Apple's servers. You can schedule messages up to 14 days in advance. This article, \" How to Schedule New Year's Messages for Midnight on Your iPhone \" first appeared on MacRumors.com Discuss this article in our forums",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:53.243662+06:00",
+      "last_seen": "2027-01-01T03:45:53.243667+06:00"
+    },
+    "macrumors.com/2026/12/31/why-should-update-iphone-before-new-year": {
+      "title": "Why You Should Update Your iPhone Software Before the New Year",
+      "url": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/",
+      "canonical": "macrumors.com/2026/12/31/why-should-update-iphone-before-new-year",
+      "published_dt": "2026-12-31T23:16:37+06:00",
+      "published_date": "2026-12-31T23:16:37+06:00",
+      "source": "MacRumors",
+      "region": "Tech",
+      "excerpt": "iPhone hackers are rapidly developing software exploits that could give them access to users' online accounts without a download or even a tap on a website, according to researchers. In a new report today filed by Reuters , mobile security firm iVerify and browser security company Report URI said that an unknown group has been testing and refining iOS code that combines two recently discovered vulnerabilities. The researchers have dubbed the malicious package \"d0wnp0ur.\" The exploit is still unreliable, according to iVerify, but it works often enough so as to be a risk to devices that haven't been updated. It's delivered through compromised websites, and if it's successful, it could steal login data, potentially allowing attackers to sign into user accounts without a password or a two-factor authentication step. Compromised websites of a similar nature were recently used to target iPhones in November's Optimizely breach . In this case, however, it's the pace at which the hackers are said to be working that's  most startling. According to iVerify, attackers were using publicly released exploit code on live websites about 14 hours after it appeared on December 27. By Wednesday, the code had reportedly been modified 433 times – and on one occasion 40 times in a single hour. Apple already fixed the main Safari flaw involved in iOS 27.3, as well as in iPadOS 26.7.4 for older iPads. However, according to iVerify's estimates, as many as 350 million iPhones (about a third of those said to be in use) have not been updated to iOS 27.3 and could remain vulnerable. Apple's latest software release is iOS 27.3.1, which rolled out on December 21 with several all-important additional security fixes. As always, make sure to install the latest update available for your device when they become available by going to Settings ➝ General ➝ Software Update, and have a Happy New Year. Tag: Cybersecurity This article, \" Why You Should Update Your iPhone Software Before the New Year \" first a",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2027-01-01T03:45:53.244454+06:00",
+      "last_seen": "2027-01-01T03:45:53.244458+06:00",
+      "posted_at": "2027-01-01T03:55:22.944532+06:00"
+    },
+    "macrumors.com/2026/12/31/what-macos-would-look-like-if-apple-bought-be": {
+      "title": "What macOS Would Look Like if Apple Had Bought Be Instead of NeXT",
+      "url": "https://www.macrumors.com/2026/12/31/what-macos-would-look-like-if-apple-bought-be/",
+      "canonical": "macrumors.com/2026/12/31/what-macos-would-look-like-if-apple-bought-be",
+      "published_dt": "2026-12-31T22:51:37+06:00",
+      "published_date": "2026-12-31T22:51:37+06:00",
+      "source": "MacRumors",
+      "region": "Tech",
+      "excerpt": "A new theme for the free Mac app RetroMac gives the original Mac OS X desktop the look of BeOS, a rival operating system Apple considered for the Mac 30 years ago. In 1996, Apple was looking for a replacement for the classic Mac OS. It compared two alternatives from companies led by former Apple executives. Steve Jobs' company, NeXT, had developed an operating system called NeXTSTEP. Jean-Louis Gassée's company, Be , had created BeOS. That November, the Los Angeles Times reported that Apple had tried to buy Be, but the two companies could not agree on a price. On December 20, 1996, Apple announced plans to buy NeXT, bringing Jobs back to the company. Apple used NeXTSTEP to build Mac OS X, which went on sale in March 2001. RetroMac's \" Mac OS X · BeOS \" theme recreates the Finder and Dock from that first release of Mac OS X. In the menu bar, Be's blue and red logo replaces the Apple logo. Open a folder and its name appears on a small yellow tab above the window. Minimize the window and it shrinks into the Dock with Apple's familiar Genie effect. Developer Maik Klotz added the theme to the \"What if\" section of the Themes menu in RetroMac 3.5 . Quitting the app restores your usual Mac desktop. RetroMac is available as a free download for Intel and Apple silicon Macs running macOS Sonoma or later. All 40 themes are included. This article, \" What macOS Would Look Like if Apple Had Bought Be Instead of NeXT \" first appeared on MacRumors.com Discuss this article in our forums",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:53.245223+06:00",
+      "last_seen": "2027-01-01T03:45:53.245228+06:00"
+    },
+    "macrumors.com/2026/12/31/airpods-max-2-100-back": {
+      "title": "Missed Out at Christmas? (RED) AirPods Max 2 $100 Discount is Back",
+      "url": "https://www.macrumors.com/2026/12/31/airpods-max-2-100-back/",
+      "canonical": "macrumors.com/2026/12/31/airpods-max-2-100-back",
+      "published_dt": "2026-12-31T22:34:58+06:00",
+      "published_date": "2026-12-31T22:34:58+06:00",
+      "source": "MacRumors",
+      "region": "Tech",
+      "excerpt": "The $100 discount on Apple's new (RED) AirPods Max 2 has returned today at Amazon and Best Buy . You can get this model for $449.00 , down from $549.00, with early January delivery at Best Buy. Note: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a purchase, we may receive a small payment, which helps us keep the site running. This is about $20 higher when compared to the all-time low prices we saw earlier this month on the (RED) model, but it's still a great $100 markdown for anyone who didn't get the AirPods Max 2 they wanted for Christmas. $100 OFF (RED) AirPods Max 2 for $449.00 If you're on the hunt for more discounts, be sure to visit our Apple Deals roundup where we recap the best Apple-related bargains of the past week. Deals Newsletter Interested in hearing more about the best deals you can find this holiday season? Sign up for our Deals Newsletter and we'll keep you updated so you don't miss the biggest deals of the season! Related Roundup: Apple Deals This article, \" Missed Out at Christmas? (RED) AirPods Max 2 $100 Discount is Back \" first appeared on MacRumors.com Discuss this article in our forums",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:53.246439+06:00",
+      "last_seen": "2027-01-01T03:45:53.246444+06:00"
+    },
+    "macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete": {
+      "title": "Apple Declares the Last 15-Inch MacBook Pro Obsolete",
+      "url": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/",
+      "canonical": "macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete",
+      "published_dt": "2026-12-31T22:29:59+06:00",
+      "published_date": "2026-12-31T22:29:59+06:00",
+      "source": "MacRumors",
+      "region": "Tech",
+      "excerpt": "Apple has added the 2019 15-inch MacBook Pro to the obsolete section of its vintage and obsolete products list , meaning it is generally no longer eligible for hardware service. Apple considers products to be obsolete once more than seven years have passed since it stopped distributing them for sale. Mac laptops may still be eligible for battery-only repairs for up to 10 years, subject to parts availability. The 2019 model was the last MacBook Pro in a 15-inch form factor. Released in May of that year, it introduced an eight-core processor option to the line, yet it lasted only six months before Apple replaced it with the first 16-inch MacBook Pro. The 15-inch machine shipped with a revised version of the much-criticized butterfly keyboard, which Apple made eligible for free repairs on the same day the laptop was announced. Its 16-inch successor returned to a scissor-switch keyboard and brought back a physical Escape key, much to users' relief. Related Roundup: MacBook Pro Tag: Vintage and Obsolete Apple Products Buyer's Guide: MacBook Pro (Buy Now) Related Forum: MacBook Pro This article, \" Apple Declares the Last 15-Inch MacBook Pro Obsolete \" first appeared on MacRumors.com Discuss this article in our forums",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:53.247335+06:00",
+      "last_seen": "2027-01-01T03:45:53.247340+06:00"
+    },
+    "macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find": {
+      "title": "WhatsApp to Make Lost Photos and Links Easier to Find",
+      "url": "https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find/",
+      "canonical": "macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find",
+      "published_dt": "2026-12-31T22:06:29+06:00",
+      "published_date": "2026-12-31T22:06:29+06:00",
+      "source": "MacRumors",
+      "region": "Tech",
+      "excerpt": "WhatsApp is testing a new feature for iOS that pulls together your recently received photos, videos, and links shared over the platform into a single hub, so you don't have to remember which chat they originally appeared in. Currently rolling out to some TestFlight users of the iOS beta, the feature lives in WhatsApp's settings, where a preview shows the latest received items, WABetaInfo reports. Tapping through to the new menu opens a full screen titled \"Media shared with you,\" where photos and videos are displayed as large tiles labeled with the chat name and time. Links appear as cards showing the page title, a short description, and the web address. The hub only shows recent items that other people have sent to you, ensuring your own shared media won't appear. As you might expect, neither will anything from disappearing chats. For older files though, you'll still need to search your chats. WhatsApp is also reportedly testing the media hub on Android, where some users can open it from the menu in the Chats tab, so it's possible that this could become a UI route to accessing it on iOS, too. Image credit: WABetaInfo The change builds upon a redesigned attachment sheet that began rolling out earlier this year . The updated media sharing interface makes it quicker to send recent photos and videos from your own library. The new media hub appears in WhatsApp beta for iOS 26.49.10.72, and WABetaInfo believes it will roll out to all users in the coming weeks. Tags: Photos , WhatsApp This article, \" WhatsApp to Make Lost Photos and Links Easier to Find \" first appeared on MacRumors.com Discuss this article in our forums",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T03:45:53.248087+06:00",
+      "last_seen": "2027-01-01T03:45:53.248092+06:00"
     }
   },
   "events": {
-    "aws_autonomous_agents": {
-      "event_id": "aws_autonomous_agents",
-      "canonical_url": "siliconangle.com/2026/12/01/aws-gives-the-green-light-for-autonomous-ai-agents-to-take-control",
-      "original_url": "https://siliconangle.com/2026/12/01/aws-gives-the-green-light-for-autonomous-ai-agents-to-take-control/",
-      "source": "SiliconANGLE",
-      "region": "Tech",
-      "topic": "AI Models and Products",
-      "institution": "Amazon Web Services",
-      "event_cluster_id": "evt_01b8ec227f",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "AWS Launches Greenlight Service to Safely Govern Autonomous AI Agents",
-      "summary": "AWS introduced Greenlight at re:Invent 2026, using mathematical proofs to enforce strict guardrails on autonomous AI agents, reducing reliance on human approvals.",
-      "highlights": [
-        "AWS Greenlight applies automated reasoning to prove agents stay within predefined operational boundaries.",
-        "The service replaces time‑consuming deterministic testing with single‑run mathematical verification.",
-        "Integrated with Strands Box sandbox, it isolates agents at the OS level to block rule violations.",
-        "Early adopters Delta Air Lines and ServiceNow plan wider use alongside Super Intelligence Control Tower."
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-12-01T22:30:53+06:00",
-      "selected_at": "2026-12-01T23:13:45.241923+06:00",
-      "status": "published",
-      "message_id": 1490
-    },
-    "aws_greenlight_agent_infrastructure": {
-      "event_id": "aws_greenlight_agent_infrastructure",
-      "canonical_url": "siliconangle.com/2026/12/01/exclusive-aws-ceo-matt-garman-reveals-the-next-cloud-platform-shift-ai-agents-become-the-new-customers",
-      "original_url": "https://siliconangle.com/2026/12/01/exclusive-aws-ceo-matt-garman-reveals-the-next-cloud-platform-shift-ai-agents-become-the-new-customers/",
-      "source": "SiliconANGLE",
-      "region": "Tech",
-      "topic": "AI Models and Products",
-      "institution": "Amazon Web Services",
-      "event_cluster_id": "evt_02db807056",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "AWS Unveils Greenlight, Positioning AI Agents as Cloud Customers",
-      "summary": "AWS introduces Greenlight, an automated reasoning service that mathematically verifies AI agent behavior, marking a shift to agents as primary cloud customers.",
-      "highlights": [
-        "Greenlight uses automated reasoning to prove compliance with enterprise‑defined rules for autonomous agents.",
-        "AWS plans to treat agents as “super users,” demanding millisecond‑scale compute provisioning.",
-        "The service combines neurosymbolic AI, merging neural inference with deterministic mathematical proofs.",
-        "Example use case: verifying that an agent rebooking flights never leaves passengers stranded."
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-12-01T22:22:37+06:00",
-      "selected_at": "2026-12-01T23:13:50.646797+06:00",
-      "status": "published",
-      "message_id": 1491
-    },
-    "android_malware_screen_streaming": {
-      "event_id": "android_malware_screen_streaming",
-      "canonical_url": "engadget.com/2332288/new-android-malware-that-streams-screens-without-consent",
-      "original_url": "https://www.engadget.com/2332288/new-android-malware-that-streams-screens-without-consent/",
-      "source": "Engadget",
-      "region": "Tech",
-      "topic": "Cybersecurity",
-      "institution": "Engadget",
-      "event_cluster_id": "evt_bcd740d075",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "New Android RAT TZRat Streams Screens Without Consent",
-      "summary": "A new Android remote‑access trojan called TZRat streams victims’ screens and logs keystrokes, operating in 38 languages without any consent prompt.",
-      "highlights": [
-        "TZRat was first observed in late September on devices in Romania and the United Arab Emirates",
-        "The malware masquerades as a Chrome app and never appears on the Google Play Store",
-        "It obtains accessibility permissions to enable screen‑mirroring, keystroke logging, and password‑field detection in 25 languages"
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-12-01T22:36:15+06:00",
-      "selected_at": "2026-12-01T23:13:56.073834+06:00",
-      "status": "published",
-      "message_id": 1492
-    },
-    "authenticator_ios_bug_lockout": {
-      "event_id": "authenticator_ios_bug_lockout",
-      "canonical_url": "techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts",
-      "original_url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
-      "source": "TechCrunch",
-      "region": "Tech",
-      "topic": "Cybersecurity",
-      "institution": "Google",
-      "event_cluster_id": "evt_23a23f4c45",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "Google patches Authenticator bug that locked iPhone users out",
-      "summary": "A bug in Google Authenticator v5.2.2 crashed for a small set of iOS 27 users, but Google halted rollout and released fix in v5.2.3.",
-      "highlights": [
-        "The crash affected iOS 27 devices, which now hold 60.67% market share.",
-        "Google stopped the v5.2.2 rollout on the App Store before issuing v5.2.3.",
-        "Auth codes remain intact after updating to the new version.",
-        "Hundreds of users reported the issue on support forums and social media."
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-12-01T22:15:38+06:00",
-      "selected_at": "2026-12-01T23:14:00.889047+06:00",
-      "status": "published",
-      "message_id": 1493
-    },
     "aws_anthropic_onprem_launch": {
       "event_id": "aws_anthropic_onprem_launch",
       "canonical_url": "siliconangle.com/2026/12/02/aws-and-anthropic-bring-frontier-ai-to-customers-on-premises-environments",
@@ -21118,6 +21048,161 @@
       "selected_at": "2026-12-31T22:04:02.931111+06:00",
       "status": "published",
       "message_id": 1833
+    },
+    "river_1_base_release": {
+      "event_id": "river_1_base_release",
+      "canonical_url": "unite.ai/river-ai-says-four-person-team-built-river-1-base-in-roughly-60-days",
+      "original_url": "https://www.unite.ai/river-ai-says-four-person-team-built-river-1-base-in-roughly-60-days/",
+      "source": "Unite.AI",
+      "region": "Tech",
+      "topic": "AI Models and Products",
+      "institution": "River AI",
+      "event_cluster_id": "evt_c134421428",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "River AI Unveils 2.66‑Trillion‑Parameter River‑1‑Base After 60‑Day Sprint",
+      "summary": "River‑1‑Base, a 2.66‑trillion‑parameter open‑weight model with 52.8 billion active parameters per token, was built by four engineers in roughly 60 days.",
+      "highlights": [
+        "River‑1‑Base runs on 2,304 NVIDIA GB300 GPUs with 57.3% sustained BF16‑equivalent FLOPs utilization.",
+        "The model achieves 0.1856 bits per byte on a private 2,000‑file benchmark, outperforming Kimi K3.1 Pro and DeepSeek‑V4‑Pro‑Base.",
+        "Training consumed 15.42 trillion tokens and roughly 1.38 million GPU‑hours, costing about $7.5 million.",
+        "The open River Open Model License allows commercial use, but full deployment requires distributed infrastructure and 5.32 TB of"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2027-01-01T01:18:04+06:00",
+      "selected_at": "2027-01-01T03:55:12.621040+06:00",
+      "status": "published",
+      "message_id": 1834
+    },
+    "grok5_beta_launch": {
+      "event_id": "grok5_beta_launch",
+      "canonical_url": "unite.ai/spacex-super-intelligence-debuts-grok-5-beta-with-50-api-discount",
+      "original_url": "https://www.unite.ai/spacex-super-intelligence-debuts-grok-5-beta-with-50-api-discount/",
+      "source": "Unite.AI",
+      "region": "Tech",
+      "topic": "AI Models and Products",
+      "institution": "SpaceX Super Intelligence",
+      "event_cluster_id": "evt_5dfb0626ee",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "SpaceX Super Intelligence Launches Grok 5 Beta with 50% API Discount",
+      "summary": "SpaceX Super Intelligence unveiled Grok 5 Beta for engineering tasks, offering developers half‑price API access and higher usage limits starting Dec 31 2026.",
+      "highlights": [
+        "Grok 5 Beta scores 85.3% on TeslaBench, beating Claude Opus 5.6 and GPT‑6.3 Astra",
+        "API pricing is $2 per million input tokens, $6 per million output tokens, with a 50% discount during beta",
+        "Model runs on a 1.8‑trillion‑parameter looped transformer trained on 100 trillion tokens using 220,000 NVIDIA GPUs",
+        "Safety tests show 0.00% harmful compliance on long‑horizon jailbreaks, improving on Grok 4.7"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2027-01-01T03:22:05+06:00",
+      "selected_at": "2027-01-01T03:55:18.106829+06:00",
+      "status": "published",
+      "message_id": 1835
+    },
+    "ios_exploit_d0wnp0ur": {
+      "event_id": "ios_exploit_d0wnp0ur",
+      "canonical_url": "macrumors.com/2026/12/31/why-should-update-iphone-before-new-year",
+      "original_url": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/",
+      "source": "MacRumors",
+      "region": "Tech",
+      "topic": "Cybersecurity",
+      "institution": "Apple",
+      "event_cluster_id": "evt_174f581121",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "iPhone Hackers Exploit Unpatched iOS Vulnerabilities, Urge Updates Before New Year",
+      "summary": "Researchers say a new package called d0wnp0ur combines two iOS flaws, letting attackers hijack accounts without downloads, prompting urgent updates.",
+      "highlights": [
+        "iVerify and Report URI identified the d0wnp0ur exploit targeting Safari on iOS 27.3",
+        "The code was modified 433 times within days, with 40 revisions in a single hour",
+        "Apple’s iOS 27.3.1 rollout adds critical fixes, yet up to 350 million iPhones remain outdated"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-31T23:16:37+06:00",
+      "selected_at": "2027-01-01T03:55:22.944568+06:00",
+      "status": "published",
+      "message_id": 1836
+    },
+    "mandatory_privacy_switch_2027": {
+      "event_id": "mandatory_privacy_switch_2027",
+      "canonical_url": "engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027",
+      "original_url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+      "source": "Engadget",
+      "region": "Tech",
+      "topic": "Browsers",
+      "institution": "Browser Vendors / Regulators",
+      "event_cluster_id": "evt_b2f44a0af5",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "California Law Forces All Browsers to Add Opt‑Out Switch by 2027",
+      "summary": "The new California **Opt Me Out Act** (SB 566) mandates every major browser to include a native setting that signals users' opt‑out preferences to websites.",
+      "highlights": [
+        "Chrome, Safari, Firefox and Edge already ship the required toggle, while Brave and DuckDuckGo enable it by default",
+        "The setting is optional for users and only applies to browsers meeting **CCPA** thresholds in California",
+        "The **CPPA** clarified that the law does not force activation; users must turn the feature on manually",
+        "If a browser lacks the switch, the **EFF**’s open‑source **Privacy Badger** extension provides similar functionality"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-31T19:15:00+06:00",
+      "selected_at": "2027-01-01T03:55:28.419668+06:00",
+      "status": "published",
+      "message_id": 1837
+    },
+    "zoho_employee_breach": {
+      "event_id": "zoho_employee_breach",
+      "canonical_url": "techradar.com/pro/security/zoho-says-hackers-stolen-employee-information-to-access-its-systems-and-steal-customer-data",
+      "original_url": "https://www.techradar.com/pro/security/zoho-says-hackers-stolen-employee-information-to-access-its-systems-and-steal-customer-data",
+      "source": "TechRadar",
+      "region": "Tech",
+      "topic": "Cybersecurity",
+      "institution": "Zoho",
+      "event_cluster_id": "evt_df8660d0cc",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Zoho Breach Exposes Customer Contacts After Social Engineering Attack",
+      "summary": "Zoho confirmed that attackers accessed two US employee accounts, stealing customer emails, phone numbers, and subscription details, while passwords and payment data remained protected.",
+      "highlights": [
+        "Two US‑based customer‑facing employees fell victim to a social engineering attack.",
+        "Threat actors exfiltrated emails, phone numbers, names, job titles, company names, and subscription invoices.",
+        "No passwords, payment credentials, or Zoho application tokens were compromised.",
+        "Zoho warned customers of targeted phishing attempts using the stolen data.",
+        "Law enforcement has been notified and the compromised accounts have been secured."
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-31T21:27:37+06:00",
+      "selected_at": "2027-01-01T03:55:33.275597+06:00",
+      "status": "published",
+      "message_id": 1838
+    },
+    "gpu_spy_vulnerability": {
+      "event_id": "gpu_spy_vulnerability",
+      "canonical_url": "techradar.com/pro/a-malicious-web-page-can-spy-on-your-gpu-to-see-what-youtube-music-video-your-browser-is-playing-and-what-other-websites-youre-visiting-too",
+      "original_url": "https://www.techradar.com/pro/a-malicious-web-page-can-spy-on-your-gpu-to-see-what-youtube-music-video-your-browser-is-playing-and-what-other-websites-youre-visiting-too",
+      "source": "TechRadar",
+      "region": "Tech",
+      "topic": "Cybersecurity",
+      "institution": "TechRadar",
+      "event_cluster_id": "evt_cd9db1393e",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "GPUScope Attack Lets Malicious Sites Spy on Your GPU Activity",
+      "summary": "Researchers reveal GPUScope can identify YouTube videos and visited sites via GPU timing, achieving up to 94% accuracy on laptops.",
+      "highlights": [
+        "GPUScope identifies YouTube videos with 94% accuracy on a ThinkPad laptop.",
+        "Website detection reaches 95% accuracy on Nvidia GeForce GT 710 in five seconds.",
+        "Attack works across Chrome, Firefox and Safari, bypassing private‑browsing modes."
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2027-01-01T03:05:00+06:00",
+      "selected_at": "2027-01-01T03:55:38.146127+06:00",
+      "status": "published",
+      "message_id": 1839
     }
   },
   "event_clusters": {
@@ -61295,14 +61380,14 @@
     },
     "evt_b2f44a0af5": {
       "event_id": "evt_b2f44a0af5",
-      "topic": "Privacy",
+      "topic": "Browsers",
       "region": "Tech",
       "sources": [
         "Engadget"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-31T21:59:32.223969+06:00",
+      "last_seen": "2027-01-01T03:48:09.749666+06:00",
       "headline": "Every browser has to add this privacy switch in 2027"
     },
     "evt_dd0b196fe4": {
@@ -61352,15 +61437,177 @@
       "confidence": 0.6,
       "last_seen": "2026-12-31T21:59:32.223976+06:00",
       "headline": "Russia reportedly threatened to target Starlink satellites over drone strikes"
+    },
+    "evt_c134421428": {
+      "event_id": "evt_c134421428",
+      "topic": "AI Models and Products",
+      "region": "Tech",
+      "sources": [
+        "Unite.AI"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T03:48:09.749598+06:00",
+      "headline": "River AI Says Four-Person Team Built River-1-Base in Roughly 60 Days"
+    },
+    "evt_54d610305f": {
+      "event_id": "evt_54d610305f",
+      "topic": "AI Models and Products",
+      "region": "Tech",
+      "sources": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T03:48:09.749617+06:00",
+      "headline": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)"
+    },
+    "evt_5dfb0626ee": {
+      "event_id": "evt_5dfb0626ee",
+      "topic": "AI Models and Products",
+      "region": "Tech",
+      "sources": [
+        "Unite.AI"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T03:48:09.749623+06:00",
+      "headline": "SpaceX Super Intelligence Debuts Grok 5 Beta With 50% API Discount"
+    },
+    "evt_174f581121": {
+      "event_id": "evt_174f581121",
+      "topic": "Cybersecurity",
+      "region": "Tech",
+      "sources": [
+        "MacRumors"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T03:48:09.749628+06:00",
+      "headline": "Why You Should Update Your iPhone Software Before the New Year"
+    },
+    "evt_b9bd698203": {
+      "event_id": "evt_b9bd698203",
+      "topic": "AI Models and Products",
+      "region": "Tech",
+      "sources": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T03:48:09.749633+06:00",
+      "headline": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)"
+    },
+    "evt_21220eb181": {
+      "event_id": "evt_21220eb181",
+      "topic": "Privacy",
+      "region": "Tech",
+      "sources": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T03:48:09.749638+06:00",
+      "headline": "France's Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg)"
+    },
+    "evt_bbd8d1e7a1": {
+      "event_id": "evt_bbd8d1e7a1",
+      "topic": "AI Models and Products",
+      "region": "Tech",
+      "sources": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T03:48:09.749640+06:00",
+      "headline": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)"
+    },
+    "evt_2428f57b5f": {
+      "event_id": "evt_2428f57b5f",
+      "topic": "Cybersecurity",
+      "region": "Tech",
+      "sources": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T03:48:09.749643+06:00",
+      "headline": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)"
+    },
+    "evt_4668f353ad": {
+      "event_id": "evt_4668f353ad",
+      "topic": "Cybersecurity",
+      "region": "Tech",
+      "sources": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T03:48:09.749645+06:00",
+      "headline": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)"
+    },
+    "evt_d3cb4f5587": {
+      "event_id": "evt_d3cb4f5587",
+      "topic": "Cybersecurity",
+      "region": "Tech",
+      "sources": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T03:48:09.749653+06:00",
+      "headline": "In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys (Stephanie Palazzolo/The Information)"
+    },
+    "evt_1f109718b8": {
+      "event_id": "evt_1f109718b8",
+      "topic": "Cloud Platforms",
+      "region": "Tech",
+      "sources": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T03:48:09.749658+06:00",
+      "headline": "Filing: US utility Xcel Energy signs a 20-year deal to power an unnamed hyperscaler's data center, with an ~$8B investment and ~4.4GW of new generation planned (Katha Kalia/Reuters)"
+    },
+    "evt_f6e0297a1e": {
+      "event_id": "evt_f6e0297a1e",
+      "topic": "Cybersecurity",
+      "region": "Tech",
+      "sources": [
+        "Techmeme"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T03:48:09.749663+06:00",
+      "headline": "37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products (Marcus Mendes/9to5Mac)"
+    },
+    "evt_df8660d0cc": {
+      "event_id": "evt_df8660d0cc",
+      "topic": "Cybersecurity",
+      "region": "Tech",
+      "sources": [
+        "TechRadar"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T03:48:09.749672+06:00",
+      "headline": "Zoho says hackers stolen employee information to access its systems and steal customer data"
+    },
+    "evt_cd9db1393e": {
+      "event_id": "evt_cd9db1393e",
+      "topic": "Cybersecurity",
+      "region": "Tech",
+      "sources": [
+        "TechRadar"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T03:48:09.749677+06:00",
+      "headline": "A malicious web page can spy on your GPU to see what YouTube music video your browser is playing — and what other websites you're visiting too"
     }
   },
   "posted_event_ids": [
-    "evt_84eced6998",
-    "evt_3533803a81",
-    "evt_b8eded7fe1",
-    "evt_10dc560c5c",
-    "evt_df7264b6b0",
-    "evt_db4b9968e1",
     "evt_e17df7d07e",
     "evt_ec98f143d6",
     "evt_bcf08f435a",
@@ -61854,15 +62101,15 @@
     "evt_4f5bad86c2",
     "evt_6ef6ce91be",
     "evt_549f8a6f33",
-    "evt_3773c40867"
+    "evt_3773c40867",
+    "evt_c134421428",
+    "evt_5dfb0626ee",
+    "evt_174f581121",
+    "evt_b2f44a0af5",
+    "evt_df8660d0cc",
+    "evt_cd9db1393e"
   ],
   "recent_titles": [
-    "anthropic unveils zero retention enterprise frontier safeguards beta",
-    "nothing unveils ear note earbuds with ai recording transcription and multi agent support",
-    "google adds server side file slicing and office support to gemini api",
-    "amazon pays 7 5 b for decart s ai optimization assets",
-    "openai launches gpt 6 2 sol and eu wide dots for chatgpt",
-    "meta launches muse personal ai agent in uk with purchase controls",
     "crowdstrike to acquire zscaler in 44 b deal targeting ai threats",
     "meta s muse ai assistant vulnerable to single page hack exploit",
     "lawmakers push oversight after nvidia restores jensen huang as ceo",
@@ -62262,12 +62509,18 @@
     "anthropic s ai agents outnumber humans ten to one safety audit warns",
     "qwen audio 4 introduces full duplex live voice model with background tasks",
     "caredge ai agent claims 102 9 million in buyer savings",
-    "russia threatens to target starlink satellites over ukraine drone strikes"
+    "russia threatens to target starlink satellites over ukraine drone strikes",
+    "river ai unveils 2 66 trillion parameter river 1 base after 60 day sprint",
+    "spacex super intelligence launches grok 5 beta with 50 api discount",
+    "iphone hackers exploit unpatched ios vulnerabilities urge updates before new year",
+    "california law forces all browsers to add opt out switch by 2027",
+    "zoho breach exposes customer contacts after social engineering attack",
+    "gpuscope attack lets malicious sites spy on your gpu activity"
   ],
   "category_coverage": {
-    "AI Models and Products": "2026-12-31T22:03:57.751916+06:00",
+    "AI Models and Products": "2027-01-01T03:55:18.106848+06:00",
     "Major Tech Companies": "2026-12-30T13:42:35.040287+06:00",
-    "Cybersecurity": "2026-12-31T22:03:42.362424+06:00",
+    "Cybersecurity": "2027-01-01T03:55:38.146146+06:00",
     "Search": "2026-12-17T20:17:31.140630+06:00",
     "Cloud Platforms": "2026-11-19T14:39:14.436889+06:00",
     "Acquisitions and Mergers": "2026-12-31T03:52:57.553990+06:00",
@@ -62276,7 +62529,7 @@
     "Consumer Technology": "2026-12-02T20:30:21.863477+06:00",
     "Open Source": "2026-12-25T13:28:02.870590+06:00",
     "Startups": "2026-11-12T04:51:20.268546+06:00",
-    "Browsers": "2026-09-09T00:27:35.272063+06:00",
+    "Browsers": "2027-01-01T03:55:28.419685+06:00",
     "Operating Systems": "2026-12-26T20:06:37.072681+06:00",
     "Major Outages": "2026-12-31T22:04:02.931124+06:00",
     "New Products": "2026-11-24T02:58:26.584255+06:00",
